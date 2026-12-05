@@ -246,7 +246,12 @@
     <desc lang="es">Un magazine conducido por María Pía y Carlota, quienes abordan novedades, chismes, concursos y mucho másl. El público podrá informarse de forma distentida y divertirse con ambos conductores y sus invitados.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261203160000 -0500" stop="20261203170000 -0500" channel="america-tv.pe">
+  <programme start="20261203160000 -0500" stop="20261203161500 -0500" channel="america-tv.pe">
+    <title lang="es">Los hilos del pasado</title>
+    <desc lang="es">Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261203161500 -0500" stop="20261203170000 -0500" channel="america-tv.pe">
     <title lang="es">Los hilos del pasado</title>
     <desc lang="es">Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro.</desc>
     <category lang="es">Telenovela</category>
@@ -256,9 +261,14 @@
     <desc lang="es">La historia de un niño que vive en una vecindad. En cada alocado episodio, el Chavo es acompañado por la Chilindrina, Kiko, Don Ramón, la Bruja del 71, Doña Florinda, el profesor Jirafales y Ñoño.</desc>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261203180000 -0500" stop="20261203193000 -0500" channel="america-tv.pe">
+  <programme start="20261203180000 -0500" stop="20261203185000 -0500" channel="america-tv.pe">
     <title lang="es">Los milagros de la rosa</title>
     <desc lang="es">La adaptación peruana del drama mexicano "La rosa de Guadalupe", que cuenta historias de personas con dificultades en su vida que experimentan milagros propiciados gracias a la Virgen de Guadalupe.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261203185000 -0500" stop="20261203193000 -0500" channel="america-tv.pe">
+    <title lang="es">Los milagros de la rosa: Perú</title>
+    <desc lang="es">Diversas historias que siguen la línea de la gran producción mexicana, adaptándose al contexto y las costumbres peruanas. Se cuentan historias dramáticas cuyos protagonistas experimentan milagros provenientes de la Virgen de Guadalupe.</desc>
     <category lang="es">Telenovela</category>
   </programme>
   <programme start="20261203193000 -0500" stop="20261203220000 -0500" channel="america-tv.pe">
@@ -266,15 +276,10 @@
     <desc lang="es">Segmento en el que un equipo de hombres y otro de mujeres compiten a diario por ver cuál de los dos sexos es el más fuerte. Ellos deberán realizar pruebas de conocimiento, rapidez mental, destreza física y pruebas de alto riesgo.</desc>
     <category lang="es">Reality Show</category>
   </programme>
-  <programme start="20261203220000 -0500" stop="20261203225000 -0500" channel="america-tv.pe">
+  <programme start="20261203220000 -0500" stop="20261203230000 -0500" channel="america-tv.pe">
     <title lang="es">La vida que me robaste</title>
     <desc lang="es">Mariana es encarcelada y pasa diez años en prisión tras recibir una condena injusta por un homicidio. Sin embargo, logra conseguir la libertad condicional y regresa para recuperar a sus dos hijas, Melissa y Stephany.</desc>
     <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261203225000 -0500" stop="20261203230000 -0500" channel="america-tv.pe">
-    <title lang="es">La tinka</title>
-    <desc lang="es">Como cada domingo, se comparten los números ganadores del sorteo millonario de la Tinka.</desc>
-    <category lang="es">Juegos</category>
   </programme>
   <programme start="20261203230000 -0500" stop="20261203231700 -0500" channel="america-tv.pe">
     <title lang="es">América noticias - Edición central</title>
@@ -376,15 +381,10 @@
     <desc lang="es">En el hermoso pueblo de Tequila, Jalisco, surge un amor ardiente, puro y fuerte, como el famoso destilado que lleva el nombre de esta cálida y fértil región donde se produce.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261204134000 -0500" stop="20261204160000 -0500" channel="america-tv.pe">
+  <programme start="20261204134000 -0500" stop="20261204161500 -0500" channel="america-tv.pe">
     <title lang="es">Mande quien mande</title>
     <desc lang="es">Un magazine conducido por María Pía y Carlota, quienes abordan novedades, chismes, concursos y mucho másl. El público podrá informarse de forma distentida y divertirse con ambos conductores y sus invitados.</desc>
     <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261204160000 -0500" stop="20261204161500 -0500" channel="america-tv.pe">
-    <title lang="es">Los hilos del pasado</title>
-    <desc lang="es">Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro.</desc>
-    <category lang="es">Telenovela</category>
   </programme>
   <programme start="20261204161500 -0500" stop="20261204170000 -0500" channel="america-tv.pe">
     <title lang="es">Los hilos del pasado</title>
@@ -396,14 +396,9 @@
     <desc lang="es">La historia de un niño que vive en una vecindad. En cada alocado episodio, el Chavo es acompañado por la Chilindrina, Kiko, Don Ramón, la Bruja del 71, Doña Florinda, el profesor Jirafales y Ñoño.</desc>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261204180000 -0500" stop="20261204185000 -0500" channel="america-tv.pe">
+  <programme start="20261204180000 -0500" stop="20261204193000 -0500" channel="america-tv.pe">
     <title lang="es">Los milagros de la rosa</title>
     <desc lang="es">La adaptación peruana del drama mexicano "La rosa de Guadalupe", que cuenta historias de personas con dificultades en su vida que experimentan milagros propiciados gracias a la Virgen de Guadalupe.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261204185000 -0500" stop="20261204193000 -0500" channel="america-tv.pe">
-    <title lang="es">Los milagros de la rosa: Perú</title>
-    <desc lang="es">Diversas historias que siguen la línea de la gran producción mexicana, adaptándose al contexto y las costumbres peruanas. Se cuentan historias dramáticas cuyos protagonistas experimentan milagros provenientes de la Virgen de Guadalupe.</desc>
     <category lang="es">Telenovela</category>
   </programme>
   <programme start="20261204193000 -0500" stop="20261204220000 -0500" channel="america-tv.pe">
@@ -451,155 +446,115 @@
     <desc lang="es">En el hermoso pueblo de Tequila, Jalisco, surge un amor ardiente, puro y fuerte, como el famoso destilado que lleva el nombre de esta cálida y fértil región donde se produce.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261205021000 -0500" stop="20261205023000 -0500" channel="america-tv.pe">
-    <title lang="es">América espectáculos</title>
-    <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
-    <category lang="es">Espectáculo</category>
-  </programme>
-  <programme start="20261205023000 -0500" stop="20261205033000 -0500" channel="america-tv.pe">
+  <programme start="20261205021000 -0500" stop="20261205030000 -0500" channel="america-tv.pe">
     <title lang="es">+ Espectáculos</title>
     <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional con la amena conducción de Rebeca Escribens. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
     <category lang="es">Espectáculo</category>
   </programme>
-  <programme start="20261205033000 -0500" stop="20261205050000 -0500" channel="america-tv.pe">
-    <title lang="es">Mande quien mande</title>
-    <desc lang="es">Un magazine conducido por María Pía y Carlota, quienes abordan novedades, chismes, concursos y mucho másl. El público podrá informarse de forma distentida y divertirse con ambos conductores y sus invitados.</desc>
-    <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261205050000 -0500" stop="20261205070000 -0500" channel="america-tv.pe">
-    <title lang="es">América noticias - Primera edición local</title>
-    <desc lang="es">Veracidad, agilidad y carisma. El primer contacto del público con la información, de la mano de nuestro equipo de periodistas.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205070000 -0500" stop="20261205085000 -0500" channel="america-tv.pe">
-    <title lang="es">América noticias - Primera edición</title>
-    <desc lang="es">Veracidad, agilidad y carisma. El primer contacto del público con la información, de la mano de nuestro equipo de periodistas.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205085000 -0500" stop="20261205091000 -0500" channel="america-tv.pe">
-    <title lang="es">América deportes</title>
-    <desc lang="es">Descubre los acontecimientos más importantes en el mundo del deporte.</desc>
-    <category lang="es">América deportes</category>
-  </programme>
-  <programme start="20261205091000 -0500" stop="20261205093000 -0500" channel="america-tv.pe">
-    <title lang="es">América espectáculos</title>
-    <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
-    <category lang="es">Espectáculo</category>
-  </programme>
-  <programme start="20261205093000 -0500" stop="20261205110000 -0500" channel="america-tv.pe">
-    <title lang="es">América hoy</title>
-    <desc lang="es">Haz tus mañanas divertidas junto a Ethel, Renzo, Natalia y Edson.</desc>
-    <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="america-tv.pe">
-    <title lang="es">+ Espectáculos</title>
-    <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional con la amena conducción de Rebeca Escribens. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
-    <category lang="es">Espectáculo</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205123500 -0500" channel="america-tv.pe">
-    <title lang="es">América noticias - Edición mediodía</title>
-    <desc lang="es">El resumen diario más ágil del acontecer nacional e internacional, de lunes a viernes con la juventud y el profesionalismo de Karina Borrero, Alvina Ruíz y Natalie Vertiz.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205123500 -0500" stop="20261205124500 -0500" channel="america-tv.pe">
-    <title lang="es">América deportes</title>
-    <desc lang="es">Descubre los acontecimientos más importantes en el mundo del deporte.</desc>
-    <category lang="es">América deportes</category>
-  </programme>
-  <programme start="20261205124500 -0500" stop="20261205130000 -0500" channel="america-tv.pe">
-    <title lang="es">América espectáculos</title>
-    <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
-    <category lang="es">Espectáculo</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205134000 -0500" channel="america-tv.pe">
-    <title lang="es">Destilando amor</title>
-    <desc lang="es">En el hermoso pueblo de Tequila, Jalisco, surge un amor ardiente, puro y fuerte, como el famoso destilado que lleva el nombre de esta cálida y fértil región donde se produce.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205134000 -0500" stop="20261205161500 -0500" channel="america-tv.pe">
-    <title lang="es">Mande quien mande</title>
-    <desc lang="es">Un magazine conducido por María Pía y Carlota, quienes abordan novedades, chismes, concursos y mucho másl. El público podrá informarse de forma distentida y divertirse con ambos conductores y sus invitados.</desc>
-    <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261205161500 -0500" stop="20261205170000 -0500" channel="america-tv.pe">
-    <title lang="es">Los hilos del pasado</title>
-    <desc lang="es">Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="america-tv.pe">
-    <title lang="es">El Chavo</title>
-    <desc lang="es">La historia de un niño que vive en una vecindad. En cada alocado episodio, el Chavo es acompañado por la Chilindrina, Kiko, Don Ramón, la Bruja del 71, Doña Florinda, el profesor Jirafales y Ñoño.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261205180000 -0500" stop="20261205193000 -0500" channel="america-tv.pe">
-    <title lang="es">Los milagros de la rosa</title>
-    <desc lang="es">La adaptación peruana del drama mexicano "La rosa de Guadalupe", que cuenta historias de personas con dificultades en su vida que experimentan milagros propiciados gracias a la Virgen de Guadalupe.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205193000 -0500" stop="20261205220000 -0500" channel="america-tv.pe">
-    <title lang="es">Esto es guerra</title>
-    <desc lang="es">Segmento en el que un equipo de hombres y otro de mujeres compiten a diario por ver cuál de los dos sexos es el más fuerte. Ellos deberán realizar pruebas de conocimiento, rapidez mental, destreza física y pruebas de alto riesgo.</desc>
-    <category lang="es">Reality Show</category>
-  </programme>
-  <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="america-tv.pe">
-    <title lang="es">La vida que me robaste</title>
-    <desc lang="es">Mariana es encarcelada y pasa diez años en prisión tras recibir una condena injusta por un homicidio. Sin embargo, logra conseguir la libertad condicional y regresa para recuperar a sus dos hijas, Melissa y Stephany.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261205231700 -0500" channel="america-tv.pe">
-    <title lang="es">América noticias - Edición central</title>
-    <desc lang="es">Sinónimo de objetividad, credibilidad y experiencia, Un espacio que presenta la más completa información del acontecer nacional e internacional.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205231700 -0500" stop="20261205232400 -0500" channel="america-tv.pe">
-    <title lang="es">América deportes</title>
-    <desc lang="es">Descubre los acontecimientos más importantes en el mundo del deporte.</desc>
-    <category lang="es">América deportes</category>
-  </programme>
-  <programme start="20261205232400 -0500" stop="20261205232700 -0500" channel="america-tv.pe">
-    <title lang="es">América noticias - Edición central</title>
-    <desc lang="es">Sinónimo de objetividad, credibilidad y experiencia, Un espacio que presenta la más completa información del acontecer nacional e internacional.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205232700 -0500" stop="20261205234500 -0500" channel="america-tv.pe">
-    <title lang="es">América espectáculos</title>
-    <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
-    <category lang="es">Espectáculo</category>
-  </programme>
-  <programme start="20261205234500 -0500" stop="20261206003000 -0500" channel="america-tv.pe">
-    <title lang="es">Desvelados</title>
-    <desc lang="es">Un programa dedicado para los que se van a dormir tarde que promete diversión, incursiones urbanas, viajes inesperados y premios en efectivo con la conducción de Korina Riverdeneira y Renato Luna.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261206003000 -0500" stop="20261206013000 -0500" channel="america-tv.pe">
-    <title lang="es">Los hilos del pasado</title>
-    <desc lang="es">Carolina, una reconocida diseñadora de moda, se obsesiona con arruinarle la vida a Cristina, una joven modelo, por enamorarse de su hijastro.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261206013000 -0500" stop="20261206021000 -0500" channel="america-tv.pe">
-    <title lang="es">Destilando amor</title>
-    <desc lang="es">En el hermoso pueblo de Tequila, Jalisco, surge un amor ardiente, puro y fuerte, como el famoso destilado que lleva el nombre de esta cálida y fértil región donde se produce.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261206021000 -0500" stop="20261206030000 -0500" channel="america-tv.pe">
-    <title lang="es">+ Espectáculos</title>
-    <desc lang="es">Lo último de la información del mundo del espectáculo nacional e internacional con la amena conducción de Rebeca Escribens. Las entrevistas más entretenidas con música en vivo la encontrarás aquí en América Espectáculos.</desc>
-    <category lang="es">Espectáculo</category>
-  </programme>
-  <programme start="20261206030000 -0500" stop="20261206043000 -0500" channel="america-tv.pe">
+  <programme start="20261205030000 -0500" stop="20261205043000 -0500" channel="america-tv.pe">
     <title lang="es">El cadáver de la novia</title>
     <desc lang="es">Víctor está a punto de casarse con Victoria. Una noche, en el bosque, el joven termina por accidente comprometido con el cadáver de una novia. Mientras él intenta regresar al lado de su amor, ella lo espera en el mundo de los vivos.</desc>
     <category lang="es">Tim Burton's Corpse Bride</category>
   </programme>
-  <programme start="20261206043000 -0500" stop="20261206051600 -0500" channel="america-tv.pe">
+  <programme start="20261205043000 -0500" stop="20261205051600 -0500" channel="america-tv.pe">
     <title lang="es">Mande quien mande</title>
     <desc lang="es">Un magazine conducido por María Pía y Carlota, quienes abordan novedades, chismes, concursos y mucho másl. El público podrá informarse de forma distentida y divertirse con ambos conductores y sus invitados.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261206051600 -0500" stop="20261206071600 -0500" channel="america-tv.pe">
+  <programme start="20261205051600 -0500" stop="20261205060000 -0500" channel="america-tv.pe">
     <title lang="es">Mande quien mande</title>
     <desc lang="es">Un magazine conducido por María Pía y Carlota, quienes abordan novedades, chismes, concursos y mucho másl. El público podrá informarse de forma distentida y divertirse con ambos conductores y sus invitados.</desc>
     <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="america-tv.pe">
+    <title lang="es">América noticias - Matutino</title>
+    <desc lang="es">Toda la información y la actualidad en el plano social y político a nivel nacional e internacional.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205070000 -0500" stop="20261205090000 -0500" channel="america-tv.pe">
+    <title lang="es">América noticias - Edición del sábado</title>
+    <desc lang="es">Sinónimo de objetividad y credibilidad, periodistas con experiencia nos traen un completo resumen del acontecer local, mundial y de espectáculos.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205090000 -0500" stop="20261205110000 -0500" channel="america-tv.pe">
+    <title lang="es">Estás en todas</title>
+    <desc lang="es">Show en el que se presentan notas del espectáculo, se realizan retos con artistas, y se meten en el detrás de cámaras de distintas producciones de televisión de Perú. Además, el estudio será visitado por distintos personajes del medio.</desc>
+    <category lang="es">Show</category>
+  </programme>
+  <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="america-tv.pe">
+    <title lang="es">TEC</title>
+    <desc lang="es">Lo último de la información tecnológica en sus diversos rubros: gadgets, televisores, celulares, cámaras fotográficas, videojuegos y todo aquello que nos conecta con el futuro.</desc>
+    <category lang="es">Tecnología</category>
+  </programme>
+  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="america-tv.pe">
+    <title lang="es">Como dice el dicho</title>
+    <desc lang="es">Espacio en el que se darán a conocer historias conmovedoras y divertidas con una fórmula muy peculiar: llevan los dichos más populares de nuestro país a la televisión.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="america-tv.pe">
+    <title lang="es">Solamente milagros</title>
+    <desc lang="es">Son historias inspiradas en hechos reales y cotidianos de nuestra sociedad peruana, hechos que nos han afectado y aún nos afectan, todos ellos tocados por un evento extraordinario: un milagro.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261205140000 -0500" stop="20261205151500 -0500" channel="america-tv.pe">
+    <title lang="es">El Chavo</title>
+    <desc lang="es">La historia de un niño que vive en una vecindad. En cada alocado episodio, el Chavo es acompañado por la Chilindrina, Kiko, Don Ramón, la Bruja del 71, Doña Florinda, el profesor Jirafales y Ñoño.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261205151500 -0500" stop="20261205164500 -0500" channel="america-tv.pe">
+    <title lang="es">Bob Esponja, la película</title>
+    <desc lang="es">Bob Esponja se despide de la ciudad de Fondo de Bikini con el fin de encontrar la corona robada del Rey Neptuno. Para ello atravesará grandes aventuras junto a sus amigos submarinos.</desc>
+    <category lang="es">The SpongeBob SquarePants Movie</category>
+  </programme>
+  <programme start="20261205164500 -0500" stop="20261205181500 -0500" channel="america-tv.pe">
+    <title lang="es">La vida secreta de tus mascotas 2</title>
+    <desc lang="es">Continúa la historia de Max y sus amigos, que siguen sus vidas secretas después de que sus dueños los dejan para ir a trabajar o a la escuela todos los días.</desc>
+    <category lang="es">The Secret Life of Pets 2</category>
+  </programme>
+  <programme start="20261205181500 -0500" stop="20261205191500 -0500" channel="america-tv.pe">
+    <title lang="es">Los milagros de la rosa</title>
+    <desc lang="es">La adaptación peruana del drama mexicano "La rosa de Guadalupe", que cuenta historias de personas con dificultades en su vida que experimentan milagros propiciados gracias a la Virgen de Guadalupe.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261205191500 -0500" stop="20261205200000 -0500" channel="america-tv.pe">
+    <title lang="es">Los milagros de la rosa: Perú</title>
+    <desc lang="es">Diversas historias que siguen la línea de la gran producción mexicana, adaptándose al contexto y las costumbres peruanas. Se cuentan historias dramáticas cuyos protagonistas experimentan milagros provenientes de la Virgen de Guadalupe.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261205200000 -0500" stop="20261205220000 -0500" channel="america-tv.pe">
+    <title lang="es">El reventonazo de la Chola</title>
+    <desc lang="es">Espacio de entretenimiento donde la música es la protagonista en todos sus géneros y la calidad internacional de nuestro anfitrión se sirve para ir entrevistando, presentando y jugando con estrellas nacionales e internacionales.</desc>
+    <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261205220000 -0500" stop="20261205223000 -0500" channel="america-tv.pe">
+    <title lang="es">El paradero de la risa</title>
+    <desc lang="es" />
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205223000 -0500" stop="20261206003000 -0500" channel="america-tv.pe">
+    <title lang="es">Creed: Corazón de campeón</title>
+    <desc lang="es">Adonis Johnson, hijo de Apollo Creed, busca a Rocky y le pide que sea su entrenador. Rocky ve en Adonis la fuerza y determinación que tenía su rival, y que lo terminó por convertir en su mejor amigo.</desc>
+    <category lang="es">Creed</category>
+  </programme>
+  <programme start="20261206003000 -0500" stop="20261206013000 -0500" channel="america-tv.pe">
+    <title lang="es">Bare Knuckle Fighting Championship</title>
+    <desc lang="es">busca luchadores profesionales experimentados que quieran ser parte del deporte de combate de más rápido crecimiento en el mundo.</desc>
+    <category lang="es">Bare Knuckle Fighting Championship</category>
+  </programme>
+  <programme start="20261206013000 -0500" stop="20261206023000 -0500" channel="america-tv.pe">
+    <title lang="es">América noticias - Matutino</title>
+    <desc lang="es">Toda la información y la actualidad en el plano social y político a nivel nacional e internacional.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261206023000 -0500" stop="20261206043000 -0500" channel="america-tv.pe">
+    <title lang="es">América noticias - Edición del sábado</title>
+    <desc lang="es">Sinónimo de objetividad y credibilidad, periodistas con experiencia nos traen un completo resumen del acontecer local, mundial y de espectáculos.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261206043000 -0500" stop="20261206063000 -0500" channel="america-tv.pe">
+    <title lang="es">Estás en todas</title>
+    <desc lang="es">Show en el que se presentan notas del espectáculo, se realizan retos con artistas, y se meten en el detrás de cámaras de distintas producciones de televisión de Perú. Además, el estudio será visitado por distintos personajes del medio.</desc>
+    <category lang="es">Show</category>
   </programme>
   <programme start="20261203060000 -0500" stop="20261203070000 -0500" channel="latina-tv.pe">
     <title lang="es">Latina noticias - Matinal nacional</title>
@@ -616,27 +571,37 @@
     <desc lang="es">El programa combina actualidad, noticias, entretenimiento, música y notas de espectáculos, renovándose para mejorar su sintonía.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261203120000 -0500" stop="20261203151500 -0500" channel="latina-tv.pe">
+  <programme start="20261203120000 -0500" stop="20261203150000 -0500" channel="latina-tv.pe">
     <title lang="es">Latina noticias - Mediodía</title>
     <desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional. La presentadora Alicia Retto presenta reportajes y entrevista a expertos para que el público se informe al completo sobre la realidad.</desc>
     <category lang="es">Noticiero</category>
   </programme>
-  <programme start="20261203151500 -0500" stop="20261203171500 -0500" channel="latina-tv.pe">
-    <title lang="es">San Martín vs. Equipo Perú</title>
-    <desc lang="es">Cobertura de los partidos de vóley de la Liga Peruana de Vóley Apuesta Total. Doce equipos se enfrentan en un evento que comenzará con una fase de grupos y que pondrá a prueba la destreza de los jugadores.</desc>
-    <category lang="es">Liga Peruana de Vóley</category>
+  <programme start="20261203150000 -0500" stop="20261203160000 -0500" channel="latina-tv.pe">
+    <title lang="es">Cuando los ángeles caen</title>
+    <desc lang="es">Un espacio que muestra testimonios de historias inspiradoras y cómo existen los ángeles en la tierra que impactan en la vida de las personas. El presentador recorre los distintos relatos y ofrece profundas reflexiones.</desc>
+    <category lang="es">Entretenimientos</category>
   </programme>
-  <programme start="20261203171500 -0500" stop="20261203193000 -0500" channel="latina-tv.pe">
-    <title lang="es">Rebaza Acosta vs. Regatas Lima</title>
-    <desc lang="es">Cobertura de los partidos de vóley de la Liga Peruana de Vóley Apuesta Total. Doce equipos se enfrentan en un evento que comenzará con una fase de grupos y que pondrá a prueba la destreza de los jugadores.</desc>
-    <category lang="es">Liga Peruana de Vóley</category>
+  <programme start="20261203160000 -0500" stop="20261203170000 -0500" channel="latina-tv.pe">
+    <title lang="es">Fruto prohibido</title>
+    <desc lang="es">Dos hermanas que se quieren mucho pero cuyos sueños son completamente diferentes. La vida de Yildiz cambia cuando conoce a Ender Argun, la reina de la sociedad.</desc>
+    <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261203193000 -0500" stop="20261203203000 -0500" channel="latina-tv.pe">
+  <programme start="20261203170000 -0500" stop="20261203180000 -0500" channel="latina-tv.pe">
+    <title lang="es">Karsu, la fuerza de una madre</title>
+    <desc lang="es">Una mujer en un matrimonio abusivo envía a su hijo a Estambul para que lo cuiden. El hijo desaparece y, tres años después, lo reencuentra, pero ahora tiene un nombre diferente.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261203180000 -0500" stop="20261203190000 -0500" channel="latina-tv.pe">
+    <title lang="es">En tierra lejana</title>
+    <desc lang="es">Alya llega a Mardin para asistir al funeral de su difunto esposo junto a su hijo de cinco años. Sin embargo, esta llegada marca un punto de no retorno, ya que el jefe de la tribu se niega a permitir que se lleve a su hijo y se marche.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261203190000 -0500" stop="20261203200000 -0500" channel="latina-tv.pe">
     <title lang="es">Pituca sin Lucas</title>
     <desc lang="es">La serie narra la historia de Techi, una mujer que enfrenta drásticos cambios en su vida luego de que su esposo la abandona, dejándola sin recursos económicos. Junto a sus tres hijas, se muda a un distrito de clase media.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261203203000 -0500" stop="20261203212000 -0500" channel="latina-tv.pe">
+  <programme start="20261203200000 -0500" stop="20261203212000 -0500" channel="latina-tv.pe">
     <title lang="es">Latina noticias - Edición central</title>
     <desc lang="es">Para complementar la información, Latina Noticias Edición Central cierra con el desarrollo de todas las noticias más importantes del día.</desc>
     <category lang="es">Noticiero</category>
@@ -761,120 +726,90 @@
     <desc lang="es">Toda la información sobre los tratamientos naturales que Nutrisa tiene para mejor la salud de las familias.</desc>
     <category lang="es">Salud</category>
   </programme>
-  <programme start="20261205013000 -0500" stop="20261205023000 -0500" channel="latina-tv.pe">
+  <programme start="20261205013000 -0500" stop="20261205033000 -0500" channel="latina-tv.pe">
     <title lang="es">Gênesis</title>
     <desc lang="es">La historia de los primeros dos mil trescientos años de la humanidad, con grandes acontecimientos exclusivos, que dan cuenta del origen de todos los problemas sociales y raciales.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261205023000 -0500" stop="20261205030000 -0500" channel="latina-tv.pe">
+  <programme start="20261205033000 -0500" stop="20261205050000 -0500" channel="latina-tv.pe">
     <title lang="es">Dos esposas</title>
     <desc lang="es">Victor Guevarra se divorcia de su esposa Yvonne Aguiluz para comenzar una relación con Janine. Sin embargo, después de la separación, Victor sufre un accidente automovilístico y se despierta creeyendo que todavía está casado con Yvonne.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261205030000 -0500" stop="20261205033000 -0500" channel="latina-tv.pe">
+  <programme start="20261205050000 -0500" stop="20261205060000 -0500" channel="latina-tv.pe">
     <title lang="es">Los trapos sucios se lavan en casa</title>
     <desc lang="es">Ambientada en Estambul, gira en torno a la vida de las familias más ricas de Estambul. Sus criadas, expuestas a los secretos, misterios y crímenes que se ocultan en estas casas, a menudo se convierten en parte de ellas.</desc>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261205033000 -0500" stop="20261205043000 -0500" channel="latina-tv.pe">
+  <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="latina-tv.pe">
     <title lang="es">Buenas nuevas, malas nuevas</title>
     <desc lang="es">Un programa que aborda los hechos más destacados de la agenda de noticias nacional e internacional. Un equipo periodístico presenta reportajes, realiza entrevistas y discute la realidad.</desc>
     <category lang="es">Noticiero</category>
   </programme>
-  <programme start="20261205043000 -0500" stop="20261205050000 -0500" channel="latina-tv.pe">
-    <title lang="es">Telebrands</title>
-    <desc lang="es">Espacio publicitario de Telebrands.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261205050000 -0500" stop="20261205060000 -0500" channel="latina-tv.pe">
-    <title lang="es">Latina noticias - Despierta con matinal</title>
-    <desc lang="es">Despierta bien informado con el noticiero matutino de Latina</desc>
+  <programme start="20261205070000 -0500" stop="20261205100000 -0500" channel="latina-tv.pe">
+    <title lang="es">Latina noticias - Fin de semana</title>
+    <desc lang="es">Un espacio informativo con los hechos más relevantes a nivel nacional e internacional, de la mano de un equipo periodístico que analiza de forma objetiva los hechos.</desc>
     <category lang="es">Noticiero</category>
   </programme>
-  <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="latina-tv.pe">
-    <title lang="es">Latina noticias - Matinal nacional</title>
-    <desc lang="es">Conéctate con la fuerza informativa de Latina con lo último del acontecer nacional e internacional.</desc>
+  <programme start="20261205100000 -0500" stop="20261205120000 -0500" channel="latina-tv.pe">
+    <title lang="es">Latina noticias - Reporte semanal</title>
+    <desc lang="es">Latina noticias: Reporte semanal es un magazine matinal peruano, de corte informativo, que se emite los sábados y domingos por Latina Televisión. Es dirigido por el periodista Juan Subauste y conducido por María Teresa Braschi.</desc>
     <category lang="es">Noticiero</category>
   </programme>
-  <programme start="20261205070000 -0500" stop="20261205090000 -0500" channel="latina-tv.pe">
-    <title lang="es">Latina noticias - Matinal</title>
-    <desc lang="es">Espacio informativo que presenta noticias de actualidad nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo sobre los acontecimientos diarios más relevantes.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205090000 -0500" stop="20261205120000 -0500" channel="latina-tv.pe">
-    <title lang="es">Arriba mi gente</title>
-    <desc lang="es">El programa combina actualidad, noticias, entretenimiento, música y notas de espectáculos, renovándose para mejorar su sintonía.</desc>
-    <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205150000 -0500" channel="latina-tv.pe">
+  <programme start="20261205120000 -0500" stop="20261205140000 -0500" channel="latina-tv.pe">
     <title lang="es">Latina noticias - Mediodía</title>
     <desc lang="es">Un programa que repasa los hechos más destacados de la agenda de noticias nacional e internacional. La presentadora Alicia Retto presenta reportajes y entrevista a expertos para que el público se informe al completo sobre la realidad.</desc>
     <category lang="es">Noticiero</category>
   </programme>
-  <programme start="20261205150000 -0500" stop="20261205160000 -0500" channel="latina-tv.pe">
-    <title lang="es">Cuando los ángeles caen</title>
-    <desc lang="es">Un espacio que muestra testimonios de historias inspiradoras y cómo existen los ángeles en la tierra que impactan en la vida de las personas. El presentador recorre los distintos relatos y ofrece profundas reflexiones.</desc>
-    <category lang="es">Entretenimientos</category>
+  <programme start="20261205140000 -0500" stop="20261205143000 -0500" channel="latina-tv.pe">
+    <title lang="es">Somos vóley</title>
+    <desc lang="es">Un espacio de difusión del vóley argentino con todos los detalles de las novedades. Los periodistas ofrecen al público las noticias exclusivas de la Liga Argentina de la disciplina y los jugadores que la conforman.</desc>
+    <category lang="es">Somos vóley</category>
   </programme>
-  <programme start="20261205160000 -0500" stop="20261205170000 -0500" channel="latina-tv.pe">
-    <title lang="es">Fruto prohibido</title>
-    <desc lang="es">Dos hermanas que se quieren mucho pero cuyos sueños son completamente diferentes. La vida de Yildiz cambia cuando conoce a Ender Argun, la reina de la sociedad.</desc>
-    <category lang="es">Telenovela</category>
+  <programme start="20261205143000 -0500" stop="20261205164500 -0500" channel="latina-tv.pe">
+    <title lang="es">Atenea vs. Equipo Perú</title>
+    <desc lang="es">Cobertura de los partidos de vóley de la Liga Peruana de Vóley Apuesta Total. Doce equipos se enfrentan en un evento que comenzará con una fase de grupos y que pondrá a prueba la destreza de los jugadores.</desc>
+    <category lang="es">Liga Peruana de Vóley</category>
   </programme>
-  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="latina-tv.pe">
-    <title lang="es">Karsu, la fuerza de una madre</title>
-    <desc lang="es">Una mujer en un matrimonio abusivo envía a su hijo a Estambul para que lo cuiden. El hijo desaparece y, tres años después, lo reencuentra, pero ahora tiene un nombre diferente.</desc>
-    <category lang="es">Telenovela</category>
+  <programme start="20261205164500 -0500" stop="20261205190000 -0500" channel="latina-tv.pe">
+    <title lang="es">Wanka vs. Circolo Sportivo</title>
+    <desc lang="es">Cobertura de los partidos de vóley de la Liga Peruana de Vóley Apuesta Total. Doce equipos se enfrentan en un evento que comenzará con una fase de grupos y que pondrá a prueba la destreza de los jugadores.</desc>
+    <category lang="es">Liga Peruana de Vóley</category>
   </programme>
-  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="latina-tv.pe">
-    <title lang="es">En tierra lejana</title>
-    <desc lang="es">Alya llega a Mardin para asistir al funeral de su difunto esposo junto a su hijo de cinco años. Sin embargo, esta llegada marca un punto de no retorno, ya que el jefe de la tribu se niega a permitir que se lleve a su hijo y se marche.</desc>
-    <category lang="es">Drama</category>
+  <programme start="20261205190000 -0500" stop="20261205213000 -0500" channel="latina-tv.pe">
+    <title lang="es">Alianza Lima vs. Universitario</title>
+    <desc lang="es">Cobertura de los partidos de vóley de la Liga Peruana de Vóley Apuesta Total. Doce equipos se enfrentan en un evento que comenzará con una fase de grupos y que pondrá a prueba la destreza de los jugadores.</desc>
+    <category lang="es">Fecha 8</category>
   </programme>
-  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="latina-tv.pe">
-    <title lang="es">Pituca sin Lucas</title>
-    <desc lang="es">La serie narra la historia de Techi, una mujer que enfrenta drásticos cambios en su vida luego de que su esposo la abandona, dejándola sin recursos económicos. Junto a sus tres hijas, se muda a un distrito de clase media.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205212000 -0500" channel="latina-tv.pe">
-    <title lang="es">Latina noticias - Edición central</title>
-    <desc lang="es">Para complementar la información, Latina Noticias Edición Central cierra con el desarrollo de todas las noticias más importantes del día.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205212000 -0500" stop="20261205232000 -0500" channel="latina-tv.pe">
+  <programme start="20261205213000 -0500" stop="20261205233000 -0500" channel="latina-tv.pe">
     <title lang="es">Yo soy</title>
     <desc lang="es">Un programa de entretenimientos que busca descubrir a los mejores imitadores nacionales. Los participantes deberán demostrar no solo un gran parecido físico con sus artistas favoritos, sino también una destacada capacidad interpretativa.</desc>
     <category lang="es">Entretenimientos</category>
   </programme>
-  <programme start="20261205232000 -0500" stop="20261206000000 -0500" channel="latina-tv.pe">
-    <title lang="es">La caída del rey</title>
-    <desc lang="es">La fachada de Kenan Baran, un hombre carismático y exitoso, comienza a resquebrajarse cuando su esposa Handan descubre una nueva infidelidad. Sofocada por años de traiciones, la mujer se enfrenta a su pasado y a su propio reflejo.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="latina-tv.pe">
-    <title lang="es">Problemas y soluciones</title>
-    <desc lang="es">Espacio de contenido religioso.</desc>
-    <category lang="es">Religioso</category>
+  <programme start="20261205233000 -0500" stop="20261206003000 -0500" channel="latina-tv.pe">
+    <title lang="es">Reporte semanal</title>
+    <desc lang="es">Aborda temas de interés nacional e internacional desde todos sus ángulos y los expresa como un destape, una primicia, una crónica social, una nota humana, una denuncia policial, en un formato simple.</desc>
+    <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261206003000 -0500" stop="20261206013000 -0500" channel="latina-tv.pe">
     <title lang="es">Nutrisa</title>
     <desc lang="es">Toda la información sobre los tratamientos naturales que Nutrisa tiene para mejor la salud de las familias.</desc>
     <category lang="es">Salud</category>
   </programme>
-  <programme start="20261206013000 -0500" stop="20261206033000 -0500" channel="latina-tv.pe">
+  <programme start="20261206013000 -0500" stop="20261206020000 -0500" channel="latina-tv.pe">
     <title lang="es">Gênesis</title>
     <desc lang="es">La historia de los primeros dos mil trescientos años de la humanidad, con grandes acontecimientos exclusivos, que dan cuenta del origen de todos los problemas sociales y raciales.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261206033000 -0500" stop="20261206050000 -0500" channel="latina-tv.pe">
-    <title lang="es">Dos esposas</title>
-    <desc lang="es">Victor Guevarra se divorcia de su esposa Yvonne Aguiluz para comenzar una relación con Janine. Sin embargo, después de la separación, Victor sufre un accidente automovilístico y se despierta creeyendo que todavía está casado con Yvonne.</desc>
-    <category lang="es">Telenovela</category>
+  <programme start="20261206020000 -0500" stop="20261206050000 -0500" channel="latina-tv.pe">
+    <title lang="es">Maratón de Valencia</title>
+    <desc lang="es">Vive lo más emocionante de la prueba de atletismo, Maratón de Valencia. Los amantes del deporte podrán disfrutar de una competición que convoca a más de 25,000 participantes en cada edición.</desc>
+    <category lang="es">Maratón de Valencia</category>
   </programme>
   <programme start="20261206050000 -0500" stop="20261206070000 -0500" channel="latina-tv.pe">
-    <title lang="es">Los trapos sucios se lavan en casa</title>
-    <desc lang="es">Ambientada en Estambul, gira en torno a la vida de las familias más ricas de Estambul. Sus criadas, expuestas a los secretos, misterios y crímenes que se ocultan en estas casas, a menudo se convierten en parte de ellas.</desc>
-    <category lang="es">Drama</category>
+    <title lang="es">Reporte semanal</title>
+    <desc lang="es">Aborda temas de interés nacional e internacional desde todos sus ángulos y los expresa como un destape, una primicia, una crónica social, una nota humana, una denuncia policial, en un formato simple.</desc>
+    <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261203000000 -0500" stop="20261203053000 -0500" channel="latina-noticias.pe">
     <title lang="es">Latina Noticias 24/7 - Madrugada</title>
@@ -1206,15 +1141,10 @@
     <desc lang="es">Juliana Soler sentía que la soledad era la constante de su vida y, el amor, algo que nunca podría conocer. Y todo, porque ella era una joven sencilla e inteligente, pero fea... Sin embargo, el destino le dará una oportunidad.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261203153000 -0500" stop="20261203183000 -0500" channel="atv.pe">
+  <programme start="20261203153000 -0500" stop="20261203200000 -0500" channel="atv.pe">
     <title lang="es">Amor eterno</title>
     <desc lang="es">Kemal es hijo de una familia de clase media. En su último año en ingeniería de minas, una chica llamada Nihan entra en su monótona vida, convirtiéndose el amor en algo imposible por la diferencia de clases.</desc>
     <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261203183000 -0500" stop="20261203200000 -0500" channel="atv.pe">
-    <title lang="es">Combate - La conferencia</title>
-    <desc lang="es" />
-    <category lang="es">Especial</category>
   </programme>
   <programme start="20261203200000 -0500" stop="20261203213000 -0500" channel="atv.pe">
     <title lang="es">Ocurre ahora</title>
@@ -1296,65 +1226,75 @@
     <desc lang="es">Un programa que combina entrevistas, invitados especiales y análisis de actualidad deportiva. Paco Bazán conduce este late night show que informa y entretiene al público con diversas secciones y charlas.</desc>
     <category lang="es">Entretenimientos</category>
   </programme>
-  <programme start="20261205010000 -0500" stop="20261205053000 -0500" channel="atv.pe">
+  <programme start="20261205010000 -0500" stop="20261205060000 -0500" channel="atv.pe">
     <title lang="es">Los hombres de Paco</title>
     <desc lang="es">La historia de la familia del inspector Paco Miranda, que es trasladado a la comisaría de San Antonio, junto a los subinspectores y amigos, Lucas y Mariano.</desc>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261205053000 -0500" stop="20261205063000 -0500" channel="atv.pe">
-    <title lang="es">ATV Noticias - Edición matinal</title>
-    <desc lang="es">Disfrute de la mejor cobertura de las noticias locales e internacionales de la actualidad para mantenerse actualizado en todo momento.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205063000 -0500" stop="20261205103000 -0500" channel="atv.pe">
-    <title lang="es">ATV Noticias - Edición matinal</title>
-    <desc lang="es">Disfrute de la mejor cobertura de las noticias locales e internacionales de la actualidad para mantenerse actualizado en todo momento.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205103000 -0500" stop="20261205120000 -0500" channel="atv.pe">
-    <title lang="es">Así de simple</title>
-    <desc lang="es">Una pareja interpretada por seis actores representan el ruido mental de todas nuestras opiniones contrapuestas a la hora de amar a una persona, con todo lo bueno y todo lo malo de una relación.</desc>
-    <category lang="es">Teatro</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="atv.pe">
-    <title lang="es">ATV Noticias</title>
-    <desc lang="es">Disfruta de los hechos más relevantes y actuales que la mejor unidad de investigación de la televisión peruana trae para ti. Con la mejor información y primicias que actúan como termómetro de la coyuntura mediática.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="atv.pe">
-    <title lang="es">Andrea</title>
-    <desc lang="es">Un programa con historias reales donde Andrea Llosa ayudará a darle solución a problemas que muchos vivimos a diario. El público se emocionará con anécdotas y vivencias de todo tipo mientras la conductora ofrece soluciones.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261205140000 -0500" stop="20261205153000 -0500" channel="atv.pe">
-    <title lang="es">La mujer en el espejo</title>
-    <desc lang="es">Juliana Soler sentía que la soledad era la constante de su vida y, el amor, algo que nunca podría conocer. Y todo, porque ella era una joven sencilla e inteligente, pero fea... Sin embargo, el destino le dará una oportunidad.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205153000 -0500" stop="20261205200000 -0500" channel="atv.pe">
-    <title lang="es">Amor eterno</title>
-    <desc lang="es">Kemal es hijo de una familia de clase media. En su último año en ingeniería de minas, una chica llamada Nihan entra en su monótona vida, convirtiéndose el amor en algo imposible por la diferencia de clases.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205213000 -0500" channel="atv.pe">
-    <title lang="es">Ocurre ahora</title>
-    <desc lang="es">Lo más relevante de la coyuntura nacional e internacional a nivel social y político, con la conducción de Mávila Huertas.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205213000 -0500" stop="20261205230000 -0500" channel="atv.pe">
-    <title lang="es">Magaly TV, la firme</title>
-    <desc lang="es">Espacio de entretenimiento y espectáculos para toda la familia. Magaly Medina regresó para meter en problemas a todos.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261205235000 -0500" channel="atv.pe">
-    <title lang="es">ATV Noticias</title>
-    <desc lang="es">Disfruta de los hechos más relevantes y actuales que la mejor unidad de investigación de la televisión peruana trae para ti. Con la mejor información y primicias que actúan como termómetro de la coyuntura mediática.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205235000 -0500" stop="20261206010000 -0500" channel="atv.pe">
+  <programme start="20261205060000 -0500" stop="20261205063000 -0500" channel="atv.pe">
     <title lang="es">En otra cancha</title>
     <desc lang="es">Un programa que combina entrevistas, invitados especiales y análisis de actualidad deportiva. Paco Bazán conduce este late night show que informa y entretiene al público con diversas secciones y charlas.</desc>
     <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261205063000 -0500" stop="20261205092000 -0500" channel="atv.pe">
+    <title lang="es">Canto andino</title>
+    <desc lang="es">Un emblemático ciclo que nos muestra a las estrellas del folclore peruano y que se convirtió en el referente televisivo de la tradición del Perú profundo.</desc>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261205092000 -0500" stop="20261205101000 -0500" channel="atv.pe">
+    <title lang="es">Warner Cartoons</title>
+    <desc lang="es">Los mejores dibujos animados de la Warner Brothers.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205101000 -0500" stop="20261205103500 -0500" channel="atv.pe">
+    <title lang="es">Bugs Bunny show</title>
+    <desc lang="es">Disfrute con los clásicos cortos animados de Looney Tunes.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205103500 -0500" stop="20261205110000 -0500" channel="atv.pe">
+    <title lang="es">Tom and Jerry Theatricals</title>
+    <desc lang="es">Sigue las alocadas aventuras del juego original del gato y el ratón mientras Tom, un gato doméstico, y Jerry, un ratón ingenioso luchan.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205110000 -0500" stop="20261205113000 -0500" channel="atv.pe">
+    <title lang="es">Don Gato y su pandilla</title>
+    <desc lang="es">Don Gato es el líder de un grupo de gatos de callejón de Nueva York, que siempre busca salirse con la suya.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205113000 -0500" stop="20261205130000 -0500" channel="atv.pe">
+    <title lang="es">Los Picapiedra</title>
+    <desc lang="es">Desde el pueblo de Pietrópolis, Pedro, Vilma y su hija Pebbles hacen que los problemas prehistóricos se transformen en carcajadas del siglo XXI, junto a sus vecinos Pablo y Betty Mármol.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205130000 -0500" stop="20261205143000 -0500" channel="atv.pe">
+    <title lang="es">Lucha Libre TNA</title>
+    <desc lang="es">Vive lo más emocionante de los encuentros de lucha organizados por Total Nonstop Action Wrestling. A través del espacio, el público podrá disfrutar de los combates más emocionantes junto a los luchadores de mayor nivel.</desc>
+    <category lang="es">Lucha Libre TNA</category>
+  </programme>
+  <programme start="20261205143000 -0500" stop="20261205160000 -0500" channel="atv.pe">
+    <title lang="es">En la línea del deber</title>
+    <desc lang="es" />
+    <category lang="es">Película</category>
+  </programme>
+  <programme start="20261205160000 -0500" stop="20261205180000 -0500" channel="atv.pe">
+    <title lang="es">Doctor Hollywood</title>
+    <desc lang="es">Ben es un joven doctor que, habiendo completado su residencia en Washington, viaja a Beverly Hills, donde aspira ganar mucho dinero como cirujano plástico. En el camino, sin embargo, sufre un accidente que cambia todos sus planes.</desc>
+    <category lang="es">Doc Hollywood</category>
+  </programme>
+  <programme start="20261205180000 -0500" stop="20261205203000 -0500" channel="atv.pe">
+    <title lang="es">Superman</title>
+    <desc lang="es">En el planeta Krypton, Jor-El envía a su hijo bebé a la Tierra. Allí, el niño es adoptado por unos granjeros que lo bautizan como Clark. Al crecer, descubrirá que tiene superpoderes y, siendo Supermán, deberá enfrentar a Lex Luthor.</desc>
+    <category lang="es">C.Ficción / 1978 / 7.3</category>
+  </programme>
+  <programme start="20261205203000 -0500" stop="20261205230000 -0500" channel="atv.pe">
+    <title lang="es">Shanghai Kid en Londres</title>
+    <desc lang="es">Corre el año 1887 cuando un chino rebelde asesina al padre de Chon Wang y escapa a Inglaterra, éste junto a su compañero Roy O'Bannon se encaminan a Londres en busca de venganza.</desc>
+    <category lang="es">Shanghai Knights</category>
+  </programme>
+  <programme start="20261205230000 -0500" stop="20261206010000 -0500" channel="atv.pe">
+    <title lang="es">Alto al crimen</title>
+    <desc lang="es">Ciclo que emite reportajes de operativos policiales contra la delincuencia, drogas y terrorismo con el fin de mantener informada a la población.</desc>
+    <category lang="es">Periodístico</category>
   </programme>
   <programme start="20261206010000 -0500" stop="20261206030000 -0500" channel="atv.pe">
     <title lang="es">Los hombres de Paco</title>
@@ -1606,80 +1546,90 @@
     <desc lang="es">Espacio publicitario de Geoherbal.</desc>
     <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="atv-mas.pe">
+  <programme start="20261205050000 -0500" stop="20261205060000 -0500" channel="atv-mas.pe">
+    <title lang="es">Documentales</title>
+    <desc lang="es">Presentación de contenidos documentales.</desc>
+    <category lang="es">Documental</category>
+  </programme>
+  <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="atv-mas.pe">
+    <title lang="es">Documentales</title>
+    <desc lang="es">Presentación de contenidos documentales.</desc>
+    <category lang="es">Documental</category>
+  </programme>
+  <programme start="20261205070000 -0500" stop="20261205100000 -0500" channel="atv-mas.pe">
+    <title lang="es">Al extremo</title>
+    <desc lang="es">Un magazine con las imágenes más impactantes, así como también con las historias que otros programas no se atreven a contar.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205100000 -0500" stop="20261205110000 -0500" channel="atv-mas.pe">
     <title lang="es">Cámara loca</title>
     <desc lang="es">Divertido espacio con mucho entretenimiento que presenta a buen ritmo vídeos inéditos, realizados por los espectadores para compartir los momentos más divertidos de sus mascotas favoritas y las personas.</desc>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261205053000 -0500" stop="20261205103000 -0500" channel="atv-mas.pe">
-    <title lang="es">ATV Noticias - Edición matinal</title>
-    <desc lang="es">Disfrute de la mejor cobertura de las noticias locales e internacionales de la actualidad para mantenerse actualizado en todo momento.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261205110000 -0500" stop="20261205113000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261205103000 -0500" stop="20261205120000 -0500" channel="atv-mas.pe">
-    <title lang="es">Así de simple</title>
-    <desc lang="es">Una pareja interpretada por seis actores representan el ruido mental de todas nuestras opiniones contrapuestas a la hora de amar a una persona, con todo lo bueno y todo lo malo de una relación.</desc>
-    <category lang="es">Teatro</category>
+  <programme start="20261205113000 -0500" stop="20261205120000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="atv-mas.pe">
-    <title lang="es">ATV noticias - Edición mediodía</title>
-    <desc lang="es">Manténgase informado a mitad de la jornada. Acompáñenos en la Edición Mediodía de ATV Noticias para repasar el acontecer nacional e internacional. Un reporte completo, riguroso y con la objetividad que usted exige.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261205120000 -0500" stop="20261205123000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205123000 -0500" stop="20261205130000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
   </programme>
   <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="atv-mas.pe">
-    <title lang="es">En contacto</title>
-    <desc lang="es">Cobertura en profundidad de las últimas noticias y eventos relevantes.</desc>
-    <category lang="es">Noticiero</category>
+    <title lang="es">Documentales</title>
+    <desc lang="es">Presentación de contenidos documentales.</desc>
+    <category lang="es">Documental</category>
   </programme>
-  <programme start="20261205140000 -0500" stop="20261205150000 -0500" channel="atv-mas.pe">
-    <title lang="es">El deportivo digital</title>
-    <desc lang="es">Repasamos toda la actualidad del mundo del deporte. El programa se centra en la Liga 1 2026, el desempeño de los clubes peruanos en la Copa Libertadores y el seguimiento de la Selección Peruana.</desc>
-    <category lang="es">El deportivo digital</category>
-  </programme>
-  <programme start="20261205150000 -0500" stop="20261205160000 -0500" channel="atv-mas.pe">
-    <title lang="es">Fé de erratas</title>
-    <desc lang="es">El análisis de las noticias más relevantes con una mirada crítica y conversaciones abiertas.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205160000 -0500" stop="20261205170000 -0500" channel="atv-mas.pe">
-    <title lang="es">Fé de erratas</title>
-    <desc lang="es">El análisis de las noticias más relevantes con una mirada crítica y conversaciones abiertas.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="atv-mas.pe">
-    <title lang="es">Matinal</title>
-    <desc lang="es" />
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="atv-mas.pe">
-    <title lang="es">Matinal</title>
-    <desc lang="es" />
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="atv-mas.pe">
-    <title lang="es">El deportivo digital</title>
-    <desc lang="es">Repasamos toda la actualidad del mundo del deporte. El programa se centra en la Liga 1 2026, el desempeño de los clubes peruanos en la Copa Libertadores y el seguimiento de la Selección Peruana.</desc>
-    <category lang="es">El deportivo digital</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205213000 -0500" channel="atv-mas.pe">
-    <title lang="es">Así de simple</title>
-    <desc lang="es">Una pareja interpretada por seis actores representan el ruido mental de todas nuestras opiniones contrapuestas a la hora de amar a una persona, con todo lo bueno y todo lo malo de una relación.</desc>
-    <category lang="es">Teatro</category>
-  </programme>
-  <programme start="20261205213000 -0500" stop="20261205223000 -0500" channel="atv-mas.pe">
-    <title lang="es">ATV noticias - Edición mediodía</title>
-    <desc lang="es">Manténgase informado a mitad de la jornada. Acompáñenos en la Edición Mediodía de ATV Noticias para repasar el acontecer nacional e internacional. Un reporte completo, riguroso y con la objetividad que usted exige.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205223000 -0500" stop="20261205233000 -0500" channel="atv-mas.pe">
-    <title lang="es">En contacto</title>
-    <desc lang="es">Cobertura en profundidad de las últimas noticias y eventos relevantes.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205233000 -0500" stop="20261206000000 -0500" channel="atv-mas.pe">
+  <programme start="20261205140000 -0500" stop="20261205180000 -0500" channel="atv-mas.pe">
     <title lang="es">Cámara loca</title>
     <desc lang="es">Divertido espacio con mucho entretenimiento que presenta a buen ritmo vídeos inéditos, realizados por los espectadores para compartir los momentos más divertidos de sus mascotas favoritas y las personas.</desc>
     <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="atv-mas.pe">
+    <title lang="es">Al extremo</title>
+    <desc lang="es">Un magazine con las imágenes más impactantes, así como también con las historias que otros programas no se atreven a contar.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="atv-mas.pe">
+    <title lang="es">Vida y empresa</title>
+    <desc lang="es" />
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205200000 -0500" stop="20261205220000 -0500" channel="atv-mas.pe">
+    <title lang="es">Concierto de la Filarmónica de Viena desde Tokio</title>
+    <desc lang="es" />
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261205220000 -0500" stop="20261205223000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205223000 -0500" stop="20261205230000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205230000 -0500" stop="20261205233000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205233000 -0500" stop="20261206000000 -0500" channel="atv-mas.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
   </programme>
   <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="atv-mas.pe">
     <title lang="es">Geoherbal</title>
@@ -1741,15 +1691,10 @@
     <desc lang="es">La mejor opción para disfrutar las mañanas con información, cultura y entretenimiento de alta calidad.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261203090000 -0500" stop="20261203120000 -0500" channel="atv-sur.pe">
+  <programme start="20261203090000 -0500" stop="20261203130000 -0500" channel="atv-sur.pe">
     <title lang="es">Nuevo día</title>
     <desc lang="es">La mejor opción para disfrutar las mañanas con información, cultura y entretenimiento de alta calidad.</desc>
     <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261203120000 -0500" stop="20261203130000 -0500" channel="atv-sur.pe">
-    <title lang="es">Los animales graciosos del planeta</title>
-    <desc lang="es">Disfrute de la mejor recopilación de videos caseros sobre animales haciendo todo tipo de travesuras.</desc>
-    <category lang="es">Comedia</category>
   </programme>
   <programme start="20261203130000 -0500" stop="20261203140000 -0500" channel="atv-sur.pe">
     <title lang="es">ATV noticias</title>
@@ -1971,20 +1916,25 @@
     <desc lang="es">Un programa de contenido musical que comparte diversos géneros como la salsa, la pachanga, la cumbia, y muchos ritmos más de todas las épocas. El programa presenta entrevistas con exponentes de la música.</desc>
     <category lang="es">Musical</category>
   </programme>
-  <programme start="20261205060000 -0500" stop="20261205090000 -0500" channel="atv-sur.pe">
+  <programme start="20261205060000 -0500" stop="20261205083000 -0500" channel="atv-sur.pe">
     <title lang="es">Nuevo día</title>
     <desc lang="es">La mejor opción para disfrutar las mañanas con información, cultura y entretenimiento de alta calidad.</desc>
     <category lang="es">Magazine</category>
   </programme>
-  <programme start="20261205090000 -0500" stop="20261205130000 -0500" channel="atv-sur.pe">
+  <programme start="20261205083000 -0500" stop="20261205120000 -0500" channel="atv-sur.pe">
     <title lang="es">Nuevo día</title>
     <desc lang="es">La mejor opción para disfrutar las mañanas con información, cultura y entretenimiento de alta calidad.</desc>
     <category lang="es">Magazine</category>
+  </programme>
+  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="atv-sur.pe">
+    <title lang="es">Desafío Marruecos</title>
+    <desc lang="es">Veintiún concursantes viajarán hasta la tierra árabe para enfrentarse a las pruebas físicas más extremas y a la convivencia con una sociedad milenaria de reglas y costumbres fascinantes.</desc>
+    <category lang="es">Reality Show</category>
   </programme>
   <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="atv-sur.pe">
-    <title lang="es">ATV noticias</title>
-    <desc lang="es">Las últimas noticias y actualidad del Perú y de todo el mundo, con informes de investigación y especiales.</desc>
-    <category lang="es">Periodístico</category>
+    <title lang="es">Desafío Marruecos</title>
+    <desc lang="es">Veintiún concursantes viajarán hasta la tierra árabe para enfrentarse a las pruebas físicas más extremas y a la convivencia con una sociedad milenaria de reglas y costumbres fascinantes.</desc>
+    <category lang="es">Reality Show</category>
   </programme>
   <programme start="20261205140000 -0500" stop="20261205143000 -0500" channel="atv-sur.pe">
     <title lang="es">Geoherbal</title>
@@ -1997,39 +1947,29 @@
     <category lang="es">Publicidad</category>
   </programme>
   <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="atv-sur.pe">
-    <title lang="es">Desafío Súper Humanos</title>
-    <desc lang="es">Una competencia en la que los participantes deben superar desafíos extremos para seguir en juego. Un concurso que pondrá a prueba la fuerza, destreza y resistencia de los participantes mientras compiten entre sí por ganar.</desc>
+    <title lang="es">Desafío India</title>
+    <desc lang="es">24 participantes que ya han participado en ediciones anteriores compiten por un premio de COL $600.000.000 y enfrentan desafíos en diversas ciudades de la India, como Pondicherry, Chengalpattu, Thirukalukundram y Kanchipuram.</desc>
     <category lang="es">Reality Show</category>
   </programme>
-  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="atv-sur.pe">
-    <title lang="es">Soy Luna</title>
-    <desc lang="es">Luna, una simple joven que desea ser patinadora profesional, debe afrontar un cambio rotundo en su vida cuando se muda con su familia a otro país. Ahora, tendrá que adaptarse a su nuevo y lujoso entorno, que poco tiene que ver con ella.</desc>
-    <category lang="es">Musical</category>
-  </programme>
-  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="atv-sur.pe">
-    <title lang="es">Desafío Marruecos</title>
-    <desc lang="es">Veintiún concursantes viajarán hasta la tierra árabe para enfrentarse a las pruebas físicas más extremas y a la convivencia con una sociedad milenaria de reglas y costumbres fascinantes.</desc>
+  <programme start="20261205180000 -0500" stop="20261205210000 -0500" channel="atv-sur.pe">
+    <title lang="es">Desafío India</title>
+    <desc lang="es">24 participantes que ya han participado en ediciones anteriores compiten por un premio de COL $600.000.000 y enfrentan desafíos en diversas ciudades de la India, como Pondicherry, Chengalpattu, Thirukalukundram y Kanchipuram.</desc>
     <category lang="es">Reality Show</category>
   </programme>
-  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="atv-sur.pe">
-    <title lang="es">Revenge</title>
-    <desc lang="es">Hay una nueva vecina en el exclusivo pueblo de los Hamptons: Emily Thorne. Ella vivió allí años atrás hasta que alguien arruinó la vida de su familia y la suya para siempre. Ahora, vuelve para vengarse.</desc>
-    <category lang="es">Drama</category>
+  <programme start="20261205210000 -0500" stop="20261205220000 -0500" channel="atv-sur.pe">
+    <title lang="es">La rebelión de los bárbaros</title>
+    <desc lang="es">Esta no es una historia sobre la gloria de Roma, es la de los millones de personas que se levantan y luchan por la libertad en la sombra del poder absoluto, y los pocos que encabezaron el ataque.</desc>
+    <category lang="es">Documental</category>
   </programme>
-  <programme start="20261205210000 -0500" stop="20261205223000 -0500" channel="atv-sur.pe">
-    <title lang="es">TV noticias central</title>
-    <desc lang="es">Con la conducción y credibilidad de Drusila Zileri y Carla Muschi, el grupo cuenta con la mejor Unidad de Investigación de la Televisión Peruana, cuyos destapes y primicias son el termómetro de la coyuntura mediática.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205223000 -0500" stop="20261205233000 -0500" channel="atv-sur.pe">
+  <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="atv-sur.pe">
     <title lang="es">Anatomía según Grey</title>
     <desc lang="es">Meredith Grey, hija de una cirujana general de renombre, integra un grupo de jóvenes doctores en el Hospital Seattle Grace. Allí, al igual que sus colegas, Meredith lucha por equilibrar su vida personal con su agitado trabajo.</desc>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261205233000 -0500" stop="20261206000000 -0500" channel="atv-sur.pe">
-    <title lang="es">Geoherbal</title>
-    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
-    <category lang="es">Publicidad</category>
+  <programme start="20261205230000 -0500" stop="20261206000000 -0500" channel="atv-sur.pe">
+    <title lang="es">Sin límites</title>
+    <desc lang="es" />
+    <category lang="es">Serie</category>
   </programme>
   <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="atv-sur.pe">
     <title lang="es">Geoherbal</title>
@@ -2082,9 +2022,9 @@
     <category lang="es">Publicidad</category>
   </programme>
   <programme start="20261206050000 -0500" stop="20261206070000 -0500" channel="atv-sur.pe">
-    <title lang="es">Tropimix</title>
-    <desc lang="es">Un programa de contenido musical que comparte diversos géneros como la salsa, la pachanga, la cumbia, y muchos ritmos más de todas las épocas. El programa presenta entrevistas con exponentes de la música.</desc>
-    <category lang="es">Musical</category>
+    <title lang="es">Desafío India</title>
+    <desc lang="es">24 participantes que ya han participado en ediciones anteriores compiten por un premio de COL $600.000.000 y enfrentan desafíos en diversas ciudades de la India, como Pondicherry, Chengalpattu, Thirukalukundram y Kanchipuram.</desc>
+    <category lang="es">Reality Show</category>
   </programme>
   <programme start="20261203060000 -0500" stop="20261203070000 -0500" channel="willax.pe">
     <title lang="es">Al día con Willax Nacional</title>
@@ -2251,12 +2191,12 @@
     <desc lang="es">Para salvar su vida, Teresa huye de México y se refugia en España, país en donde se sumergirá en el mundo del narco y se convertirá en la Reina de la mafia.</desc>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261205000000 -0500" stop="20261205003000 -0500" channel="willax.pe">
+  <programme start="20261205000000 -0500" stop="20261205010000 -0500" channel="willax.pe">
     <title lang="es">UDM</title>
     <desc lang="es">Descubre los mejores consejos en moda, familia, salud, belleza y tips para el hogar que te ayudarán a llevar un mejor estilo de vida de una forma entretenida y divertida, y además cada día te sorprenderá con un invitado especial.</desc>
     <category lang="es">Entretenimientos</category>
   </programme>
-  <programme start="20261205003000 -0500" stop="20261205053000 -0500" channel="willax.pe">
+  <programme start="20261205010000 -0500" stop="20261205053000 -0500" channel="willax.pe">
     <title lang="es">Nutrisa</title>
     <desc lang="es">Toda la información sobre los tratamientos naturales que Nutrisa tiene para mejor la salud de las familias.</desc>
     <category lang="es">Salud</category>
@@ -2266,95 +2206,90 @@
     <desc lang="es">Espacio de televenta de Bio Nutrition para que los compradores puedan informarse sobre el producto y tomar una decisión responsable sobre sus futuras adquisiciones.</desc>
     <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="willax.pe">
-    <title lang="es">Al día con Willax Nacional</title>
-    <desc lang="es">Al Dia con Willax es un noticiero matutino que lleva hasta sus hogares lo último de la información local, nacional.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261205060000 -0500" stop="20261205080000 -0500" channel="willax.pe">
+    <title lang="es">Hechos en Willax</title>
+    <desc lang="es">Un resumen de los hechos más relevantes de la semana en un bloque de opinión e informativo. Junto al presentador Gonzalo Iwasaki, el público podrá informarse al completo sobre la realidad.</desc>
+    <category lang="es">Periodístico</category>
   </programme>
-  <programme start="20261205070000 -0500" stop="20261205090000 -0500" channel="willax.pe">
-    <title lang="es">Al día con Willax</title>
-    <desc lang="es">Un noticiero matutino que lleva hasta sus hogares lo último de la información local, nacional e internacional. El formato lleva también el comentario deportivo actualizado.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261205080000 -0500" stop="20261205083000 -0500" channel="willax.pe">
+    <title lang="es">Bio Nutrition</title>
+    <desc lang="es">Espacio de televenta de Bio Nutrition para que los compradores puedan informarse sobre el producto y tomar una decisión responsable sobre sus futuras adquisiciones.</desc>
+    <category lang="es">Publicidad</category>
   </programme>
-  <programme start="20261205090000 -0500" stop="20261205093000 -0500" channel="willax.pe">
+  <programme start="20261205083000 -0500" stop="20261205093000 -0500" channel="willax.pe">
+    <title lang="es">El doctor del pueblo</title>
+    <desc lang="es">Narra la historia de José Gregorio Hernández, mejor conocido como "El Doctor del Pueblo". Cada historia está basada en la vida real y los milagros del Dr. José Gregorio Hernández, un doctor que ayudaba a la gente de bajos recursos.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261205093000 -0500" stop="20261205100000 -0500" channel="willax.pe">
+    <title lang="es">UDM</title>
+    <desc lang="es">Descubre los mejores consejos en moda, familia, salud, belleza y tips para el hogar que te ayudarán a llevar un mejor estilo de vida de una forma entretenida y divertida, y además cada día te sorprenderá con un invitado especial.</desc>
+    <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261205100000 -0500" stop="20261205103000 -0500" channel="willax.pe">
+    <title lang="es">M&amp;M, la verdad detrás de la belleza</title>
+    <desc lang="es">La salud y la estética se encuentran en un espacio especializado en cirugía plástica y dermatología.</desc>
+    <category lang="es">Salud</category>
+  </programme>
+  <programme start="20261205103000 -0500" stop="20261205110000 -0500" channel="willax.pe">
     <title lang="es">Espectáculos</title>
     <desc lang="es" />
     <category lang="es">Entretenimientos</category>
   </programme>
-  <programme start="20261205093000 -0500" stop="20261205112500 -0500" channel="willax.pe">
-    <title lang="es">Qué mañana</title>
-    <desc lang="es">Un magazine que combina charlas sobre actualidad, espectáculos y tendencias. Junto a Gian Piero Díaz, Andrea Arana, Marycarmen Sjoo y Víctor Hugo Dávila, el público disfruta de juegos, personajes, expertos, historias, opiniones y más.</desc>
-    <category lang="es">Magazine</category>
-  </programme>
-  <programme start="20261205112500 -0500" stop="20261205125000 -0500" channel="willax.pe">
-    <title lang="es">Willax noticias - Edición mediodía</title>
-    <desc lang="es">Noticiero del mediodía con el avance de los hechos más resaltante de la jornada periodística.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205125000 -0500" stop="20261205134000 -0500" channel="willax.pe">
-    <title lang="es">Mi vida eres tú</title>
-    <desc lang="es">Cevdet es un comandante que lucha por su país en la Guerra de los Balcanes. Tras la caída del Imperio Otomano, Cevdet es dado por muerto, razón por la que su esposa decide irse del país. Ocho años después, Cevdet aparece con vida.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261205134000 -0500" stop="20261205143000 -0500" channel="willax.pe">
-    <title lang="es">Esposa joven</title>
-    <desc lang="es">Zehra, una niña de trece años, ve cómo sus sueños se desvanecen cuando es obligada a casarse con el hijo de un poderoso líder de un clan. Por este motivo, Zehra deberá abandonar la escuela y postergar sus grandes anhelos.</desc>
-    <category lang="es">Romántica</category>
-  </programme>
-  <programme start="20261205143000 -0500" stop="20261205165500 -0500" channel="willax.pe">
-    <title lang="es">Amor y fuego</title>
-    <desc lang="es">Rodrigo González y Gigi Mitre comentan las últimas noticias de espectáculos y entretenimiento, con toda la diversión y picardía que los caracteriza.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261205165500 -0500" stop="20261205180000 -0500" channel="willax.pe">
-    <title lang="es">UDM</title>
-    <desc lang="es">Descubre los mejores consejos en moda, familia, salud, belleza y tips para el hogar que te ayudarán a llevar un mejor estilo de vida de una forma entretenida y divertida, y además cada día te sorprenderá con un invitado especial.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="willax.pe">
+  <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="willax.pe">
     <title lang="es">Caso cerrado</title>
     <desc lang="es">La abogada Ana María Polo está lista para enfrentarse a cualquier situación y resolver de una vez por todas cualquier polémica.</desc>
     <category lang="es">Talk Show</category>
   </programme>
-  <programme start="20261205190000 -0500" stop="20261205195500 -0500" channel="willax.pe">
-    <title lang="es">Willax noticias - Edición central</title>
-    <desc lang="es">Edición central con el desarrollo y cobertura noticiosa de todos los acontecimientos nacionales e internacionales.</desc>
-    <category lang="es">Noticiero</category>
+  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="willax.pe">
+    <title lang="es">Mundo tuerca</title>
+    <desc lang="es">Lo mejor de la industria automotriz y motorizado, llega a tu hogar con reportajes, informes especiales, test drive, travesías y entrevistas a los principales protagonistas, con un enfoque dinámico y entretenido.</desc>
+    <category lang="es">Mundo tuerca</category>
   </programme>
-  <programme start="20261205195500 -0500" stop="20261205205500 -0500" channel="willax.pe">
-    <title lang="es">Contracorriente</title>
-    <desc lang="es">Contracorriente es un programa de investigación periodística sobre temas políticos, económicos y sociales de actualidad. A través del espacio, un equipo de reporteros ofrece primicias de la coyuntura peruana.</desc>
-    <category lang="es">Interés general</category>
+  <programme start="20261205130000 -0500" stop="20261205150000 -0500" channel="willax.pe">
+    <title lang="es">Fatmagul</title>
+    <desc lang="es">Historia de una dulce y virginal joven huérfana que sueña con una mejor vida junto a su gran amor, Mustafá. Sin embargo, una fatal madrugada, en su camino se cruzan unos jóvenes que cambiarán su vida para siempre.</desc>
+    <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261205205500 -0500" stop="20261205220000 -0500" channel="willax.pe">
-    <title lang="es">Beto a saber</title>
-    <desc lang="es">Un espacio periodístico que incluye reportajes diarios centrados en la política peruana, donde el humor tiene un importante lugar.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="willax.pe">
-    <title lang="es">Ahora y en la hora</title>
-    <desc lang="es">Christian Hudtwalcker aborda os temas que otros evitan y que son de interés nacional, especialmente de cara a las futuras elecciones 2026. El público podrá informarse al completo sobre la realidad nacional e internacional.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261206000000 -0500" channel="willax.pe">
-    <title lang="es">La reina del sur</title>
-    <desc lang="es">Para salvar su vida, Teresa huye de México y se refugia en España, país en donde se sumergirá en el mundo del narco y se convertirá en la Reina de la mafia.</desc>
+  <programme start="20261205150000 -0500" stop="20261205160000 -0500" channel="willax.pe">
+    <title lang="es">Virgen Morena</title>
+    <desc lang="es">Aferrados a la fe, los personajes consiguen que Nuestra Señora de Guadalupe, conocida como La Virgen Morena, les conceda el milagro. Una producción basada en hechos reales en la que la fe se pone a prueba en los momentos más difíciles.</desc>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261206000000 -0500" stop="20261206010000 -0500" channel="willax.pe">
+  <programme start="20261205160000 -0500" stop="20261205170000 -0500" channel="willax.pe">
+    <title lang="es">El doctor del pueblo</title>
+    <desc lang="es">Narra la historia de José Gregorio Hernández, mejor conocido como "El Doctor del Pueblo". Cada historia está basada en la vida real y los milagros del Dr. José Gregorio Hernández, un doctor que ayudaba a la gente de bajos recursos.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="willax.pe">
     <title lang="es">UDM</title>
     <desc lang="es">Descubre los mejores consejos en moda, familia, salud, belleza y tips para el hogar que te ayudarán a llevar un mejor estilo de vida de una forma entretenida y divertida, y además cada día te sorprenderá con un invitado especial.</desc>
     <category lang="es">Entretenimientos</category>
   </programme>
-  <programme start="20261206010000 -0500" stop="20261206053000 -0500" channel="willax.pe">
+  <programme start="20261205180000 -0500" stop="20261205200000 -0500" channel="willax.pe">
+    <title lang="es">Caso cerrado</title>
+    <desc lang="es">La abogada Ana María Polo está lista para enfrentarse a cualquier situación y resolver de una vez por todas cualquier polémica.</desc>
+    <category lang="es">Talk Show</category>
+  </programme>
+  <programme start="20261205200000 -0500" stop="20261205220000 -0500" channel="willax.pe">
+    <title lang="es">El justiciero</title>
+    <desc lang="es">McCall está convencido de haber dejado atrás su misterioso pasado y ahora se dedica a construir una vida nueva y tranquila. Pero cuando conoce a una joven que está en manos de gánsteres rusos ultra violentos, se sentirá obligado a ayudarla.</desc>
+    <category lang="es">The Equalizer</category>
+  </programme>
+  <programme start="20261205220000 -0500" stop="20261206000000 -0500" channel="willax.pe">
+    <title lang="es">La reina del sur</title>
+    <desc lang="es">Para salvar su vida, Teresa huye de México y se refugia en España, país en donde se sumergirá en el mundo del narco y se convertirá en la Reina de la mafia.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261206000000 -0500" stop="20261206053000 -0500" channel="willax.pe">
     <title lang="es">Nutrisa</title>
     <desc lang="es">Toda la información sobre los tratamientos naturales que Nutrisa tiene para mejor la salud de las familias.</desc>
     <category lang="es">Salud</category>
   </programme>
   <programme start="20261206053000 -0500" stop="20261206073000 -0500" channel="willax.pe">
-    <title lang="es">Bio Nutrition</title>
-    <desc lang="es">Espacio de televenta de Bio Nutrition para que los compradores puedan informarse sobre el producto y tomar una decisión responsable sobre sus futuras adquisiciones.</desc>
-    <category lang="es">Publicidad</category>
+    <title lang="es">UDM</title>
+    <desc lang="es">Descubre los mejores consejos en moda, familia, salud, belleza y tips para el hogar que te ayudarán a llevar un mejor estilo de vida de una forma entretenida y divertida, y además cada día te sorprenderá con un invitado especial.</desc>
+    <category lang="es">Entretenimientos</category>
   </programme>
   <programme start="20261203060000 -0500" stop="20261203073000 -0500" channel="panamericana.pe">
     <title lang="es">Buenos días, Perú - Primera edición</title>
@@ -2431,12 +2366,7 @@
     <desc lang="es">Una serie que sigue el conflicto entre Raquel, una madre de valores firmes, y su hija María de Fátima, fría y ambiciosa. La jóven está dispuesta a traicionar a su familia y vender su hogar para conseguir fama y lujos en Río de Janeiro.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261203234500 -0500" stop="20261204000000 -0500" channel="panamericana.pe">
-    <title lang="es">MacGyver</title>
-    <desc lang="es">MacGyver es un ex agente de las Fuerzas Especiales que ahora lucha contra los criminales y villanos de todo el mundo, apelando a su conocimiento e improvisando con elementos de la vida cotidiana.</desc>
-    <category lang="es">Acción</category>
-  </programme>
-  <programme start="20261204000000 -0500" stop="20261204003000 -0500" channel="panamericana.pe">
+  <programme start="20261203234500 -0500" stop="20261204003000 -0500" channel="panamericana.pe">
     <title lang="es">MacGyver</title>
     <desc lang="es">MacGyver es un ex agente de las Fuerzas Especiales que ahora lucha contra los criminales y villanos de todo el mundo, apelando a su conocimiento e improvisando con elementos de la vida cotidiana.</desc>
     <category lang="es">Acción</category>
@@ -2526,112 +2456,92 @@
     <desc lang="es">Un programa de entrevistas conducido por la carismática Chola Chabuca.</desc>
     <category lang="es">Entrevista</category>
   </programme>
-  <programme start="20261204230000 -0500" stop="20261204234500 -0500" channel="panamericana.pe">
+  <programme start="20261204230000 -0500" stop="20261205000000 -0500" channel="panamericana.pe">
     <title lang="es">Vale todo</title>
     <desc lang="es">Una serie que sigue el conflicto entre Raquel, una madre de valores firmes, y su hija María de Fátima, fría y ambiciosa. La jóven está dispuesta a traicionar a su familia y vender su hogar para conseguir fama y lujos en Río de Janeiro.</desc>
     <category lang="es">Telenovela</category>
   </programme>
-  <programme start="20261204234500 -0500" stop="20261205003000 -0500" channel="panamericana.pe">
-    <title lang="es">MacGyver</title>
-    <desc lang="es">MacGyver es un ex agente de las Fuerzas Especiales que ahora lucha contra los criminales y villanos de todo el mundo, apelando a su conocimiento e improvisando con elementos de la vida cotidiana.</desc>
-    <category lang="es">Acción</category>
-  </programme>
-  <programme start="20261205003000 -0500" stop="20261205050000 -0500" channel="panamericana.pe">
-    <title lang="es">Geoherbal</title>
-    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="panamericana.pe">
-    <title lang="es">Telebrands</title>
-    <desc lang="es">Espacio publicitario de Telebrands.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261205053000 -0500" stop="20261205060000 -0500" channel="panamericana.pe">
-    <title lang="es">Buenos días Perú</title>
-    <desc lang="es">Toda la información para comenzar el día con los sucesos más impactantes de la jornada diaria, acompañados de entrevistas, enlaces en vivo y los mejores informes especiales.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205060000 -0500" stop="20261205073000 -0500" channel="panamericana.pe">
-    <title lang="es">Buenos días, Perú - Primera edición</title>
-    <desc lang="es">La mejor información para empezar el día, los sucesos más impactantes de la jornada diaria, acompañados de entrevistas, enlaces en vivo y los mejores informes especiales en este espacio.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205073000 -0500" stop="20261205093000 -0500" channel="panamericana.pe">
-    <title lang="es">Buenos días, Perú - Segunda edición</title>
-    <desc lang="es">La mejor información para empezar el día, los sucesos más impactantes de la jornada diaria, acompañados de entrevistas, enlaces en vivo y los mejores informes especiales en este espacio.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205093000 -0500" stop="20261205100000 -0500" channel="panamericana.pe">
-    <title lang="es">Quality Products</title>
-    <desc lang="es">Con más de 20 años brindándote soluciones prácticas e innovadoras en salud, belleza, fitness, cocina y hogar, te traemos una selección de nuestros mejores productos para que puedas adquirirlos de la forma más segura y cómoda posible.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261205100000 -0500" stop="20261205101500 -0500" channel="panamericana.pe">
-    <title lang="es">Fitosana - Vida sana</title>
-    <desc lang="es">Fitosana Vida Sana busca rescatar el conocimiento ancestral peruano sobre plantas medicinales y llevar naturaleza pura a millones de hogares a través de sus productos.</desc>
-    <category lang="es">Salud</category>
-  </programme>
-  <programme start="20261205101500 -0500" stop="20261205104500 -0500" channel="panamericana.pe">
-    <title lang="es">Telebrands</title>
-    <desc lang="es">Espacio publicitario de Telebrands.</desc>
-    <category lang="es">Publicidad</category>
-  </programme>
-  <programme start="20261205104500 -0500" stop="20261205120000 -0500" channel="panamericana.pe">
-    <title lang="es">Detrás de cámaras</title>
-    <desc lang="es">El programa ofrece una mirada al "backstage" de la televisión peruana, con entrevistas y contenido en vivo sobre la farándula.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="panamericana.pe">
-    <title lang="es">24 horas - Edición mediodía</title>
-    <desc lang="es">Las últimas novedades con un estilo fresco y dinámico, sucesos, espectáculos, tecnología y todo lo que usted quiere ver para comenzar la tarde, con un toque informativo, serio e imparcial.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205150000 -0500" channel="panamericana.pe">
-    <title lang="es">24 horas - Edición mediodía</title>
-    <desc lang="es">Las últimas novedades con un estilo fresco y dinámico, sucesos, espectáculos, tecnología y todo lo que usted quiere ver para comenzar la tarde, con un toque informativo, serio e imparcial.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205150000 -0500" stop="20261205163000 -0500" channel="panamericana.pe">
-    <title lang="es">La calle no calla</title>
-    <desc lang="es">Una producción que busca visibilizar el amplio abanico estético y temático que se desarrolla en el espacio público. Abarcamos diversas expresiones de las artes visuales como el muralismo, fotografía, teatro, grafiti, danza y música.</desc>
-    <category lang="es">Documental</category>
-  </programme>
-  <programme start="20261205163000 -0500" stop="20261205180000 -0500" channel="panamericana.pe">
-    <title lang="es">La hija del Mariachi</title>
-    <desc lang="es">La noche que Rosario ve a Emiliano en las puertas del bar, con huellas de haber sido atracado, decide ayudarlo sin saber que es un acaudalado joven que ha llegado a Bogotá huyendo de la justicia por un delito que no cometió.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261205180000 -0500" stop="20261205193000 -0500" channel="panamericana.pe">
-    <title lang="es">La familia Ingalls</title>
-    <desc lang="es">Sigue a los Ingalls, una familia humilde que vive en el pueblo de Walnut Grove, Minnesota, a finales del siglo XIX. Exploran territorios inexplorados, enfrentándose a indígenas, animales salvajes y otros peligros.</desc>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261205193000 -0500" stop="20261205203000 -0500" channel="panamericana.pe">
-    <title lang="es">Novelas bíblicas</title>
-    <desc lang="es">Las Novelas Bíblicas son superproducciones de corte épico e histórico que adaptan las historias más famosas de la humanidad.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261205203000 -0500" stop="20261205220000 -0500" channel="panamericana.pe">
-    <title lang="es">24 horas - Edición central</title>
-    <desc lang="es">Noticias, espectáculos, tecnología y todo lo que usted quiere ver para comenzar la tarde. Con la seriedad y objetividad de la fuerza informativa de Panamericana.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="panamericana.pe">
-    <title lang="es">Esta noche</title>
-    <desc lang="es">Un programa de entrevistas conducido por la carismática Chola Chabuca.</desc>
-    <category lang="es">Entrevista</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261206000000 -0500" channel="panamericana.pe">
-    <title lang="es">Vale todo</title>
-    <desc lang="es">Una serie que sigue el conflicto entre Raquel, una madre de valores firmes, y su hija María de Fátima, fría y ambiciosa. La jóven está dispuesta a traicionar a su familia y vender su hogar para conseguir fama y lujos en Río de Janeiro.</desc>
-    <category lang="es">Telenovela</category>
-  </programme>
-  <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="panamericana.pe">
+  <programme start="20261205000000 -0500" stop="20261205003000 -0500" channel="panamericana.pe">
     <title lang="es">Los portales</title>
     <desc lang="es">Emilia Drago presenta este espacio en el cual podrás conocer la mejor oferta inmobiliaria para que puedas hacer realidad el sueño de la casa propia en diez ciudades de Perú: lotes, residencias, departamentos y mucho más.</desc>
     <category lang="es">Servicios</category>
   </programme>
-  <programme start="20261206003000 -0500" stop="20261206053000 -0500" channel="panamericana.pe">
+  <programme start="20261205003000 -0500" stop="20261205053000 -0500" channel="panamericana.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205053000 -0500" stop="20261205080000 -0500" channel="panamericana.pe">
+    <title lang="es">Encantos del Perú</title>
+    <desc lang="es">Repleto de expresiones culturales, como la música y la danza, Perú es un país lleno de encanto y motivación. Lesly Cabello recorre estas tierras, mientras muestra los mejores shows musicales, documentales y mucho más.</desc>
+    <category lang="es">Turismo</category>
+  </programme>
+  <programme start="20261205080000 -0500" stop="20261205090000 -0500" channel="panamericana.pe">
+    <title lang="es">En forma</title>
+    <desc lang="es">Espacio que abarca todos los aspectos de la salud, para que conozcas las últimas novedades en tratamientos médicos, medicina alternativa, bienestar y ejercicio, así como los más recientes descubrimientos en nutrición y belleza.</desc>
+    <category lang="es">Salud</category>
+  </programme>
+  <programme start="20261205090000 -0500" stop="20261205100000 -0500" channel="panamericana.pe">
+    <title lang="es">Vida y hogar</title>
+    <desc lang="es">Espacio orientado a miles de familias y profesionales de la construcción, decoración y diseño.</desc>
+    <category lang="es">Decoración</category>
+  </programme>
+  <programme start="20261205100000 -0500" stop="20261205104500 -0500" channel="panamericana.pe">
+    <title lang="es">La cajita musical</title>
+    <desc lang="es">El público podrá conocer un poco más el folklore peruano de la mano de Haydee Raymundo. La conductora realiza un recorrido especial por las fiestas y eventos tradicionales del país en los que resalta la variedad musical que poseen.</desc>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261205104500 -0500" stop="20261205113000 -0500" channel="panamericana.pe">
+    <title lang="es">Telebrands</title>
+    <desc lang="es">Espacio publicitario de Telebrands.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205113000 -0500" stop="20261205120000 -0500" channel="panamericana.pe">
+    <title lang="es">Visión futuro</title>
+    <desc lang="es">Es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Exploramos el mundo de las imágenes virtuales.</desc>
+    <category lang="es">Educativo</category>
+  </programme>
+  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="panamericana.pe">
+    <title lang="es">¡Escápate!</title>
+    <desc lang="es">Guía a través de la cual conocerás los más imponentes lugares turísticos de Alemania y el extranjero, donde los presentadores escalan, bucean, caminan y también degustan las especialidades culinarias de cada lugar visitado.</desc>
+    <category lang="es">Turismo</category>
+  </programme>
+  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="panamericana.pe">
+    <title lang="es">Vende +</title>
+    <desc lang="es">Un espacio para contar tu historia, mostrar tu marca e inspirar a muchas personas.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261205140000 -0500" stop="20261205160000 -0500" channel="panamericana.pe">
+    <title lang="es">Saras y Kumud</title>
+    <desc lang="es">A un joven aristocrático llamado Saras Vyas le organizan una boda acordada con Kumud Desai, pero él se niega y con el transcurrir del tiempo, él se da cuenta de que aquella decisión fue un gran error.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261205160000 -0500" stop="20261205190000 -0500" channel="panamericana.pe">
+    <title lang="es">El show de Edwin</title>
+    <desc lang="es">Programa que cuenta con secuencias de entrevistas a grandes artistas, concursos para el público y un fuerte enfoque social destinado a cumplir sueños y brindar ayuda solidaria a familias de escasos recursos.</desc>
+    <category lang="es">Entretenimientos</category>
+  </programme>
+  <programme start="20261205190000 -0500" stop="20261205210000 -0500" channel="panamericana.pe">
+    <title lang="es">24 horas - Edición de los sábados</title>
+    <desc lang="es">Termina el día bien informado con la edición sabatina de este espacio, que con la objetividad y seriedad que ya conoces trae para ti los acontecimientos más importantes del momento.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205210000 -0500" stop="20261205230000 -0500" channel="panamericana.pe">
+    <title lang="es">JB Noticias</title>
+    <desc lang="es">Un espacio lleno de humor y risas.</desc>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205230000 -0500" stop="20261206000000 -0500" channel="panamericana.pe">
+    <title lang="es">Inka MMA Profesional</title>
+    <desc lang="es">Transmisión del INKA MMA Profesional, una de las competencias más reconocidas en el circuito nacional de artes marciales mixtas. El evento contará con la presencia de destacados atletas nacionales e internacionales.</desc>
+    <category lang="es">Inka MMA Profesional</category>
+  </programme>
+  <programme start="20261206000000 -0500" stop="20261206010000 -0500" channel="panamericana.pe">
+    <title lang="es">Cazador de talentos</title>
+    <desc lang="es">Un ciclo que combina entretenimiento, diversión y la promoción de nuevos talentos. El reality contará con tres jurados y el premio incluirá la grabación de un EP y un contrato para trabajar en la cadena de restaurantes y hoteles Rústica.</desc>
+    <category lang="es">Reality Show</category>
+  </programme>
+  <programme start="20261206010000 -0500" stop="20261206053000 -0500" channel="panamericana.pe">
     <title lang="es">Geoherbal</title>
     <desc lang="es">Espacio publicitario de Geoherbal.</desc>
     <category lang="es">Publicidad</category>
@@ -3332,9 +3242,9 @@
     <category lang="es">Torneo Infantil Sportmanía</category>
   </programme>
   <programme start="20261203180000 -0500" stop="20261203190000 -0500" channel="tv-peru.pe">
-    <title lang="es">Sucedió en el Perú</title>
-    <desc lang="es">Segmento de historia, único en su género, dedicado a reseñar los acontecimientos más importantes en el desarrollo socioeconómico y cultural del Perú, siendo un puente entre los conocimientos de especialistas y el público en general.</desc>
-    <category lang="es">- Infantería inmortal - Batalla de Tarapacá</category>
+    <title lang="es">Sonidos del mundo</title>
+    <desc lang="es">Un espacio dedicado a la difusión de la música, la identidad y la diversidad cultural.</desc>
+    <category lang="es">- Lelé Guillén</category>
   </programme>
   <programme start="20261203190000 -0500" stop="20261203200000 -0500" channel="tv-peru.pe">
     <title lang="es">GeoMundo</title>
@@ -3447,14 +3357,14 @@
     <category lang="es">Torneo Infantil Sportmanía</category>
   </programme>
   <programme start="20261204180000 -0500" stop="20261204190000 -0500" channel="tv-peru.pe">
-    <title lang="es">Sonidos del mundo</title>
-    <desc lang="es">Un espacio dedicado a la difusión de la música, la identidad y la diversidad cultural.</desc>
-    <category lang="es">- Lelé Guillén</category>
+    <title lang="es">Reportaje al Perú</title>
+    <desc lang="es">Descubre los secretos del café cusqueño, conoce el trabajo de sus productores y déjate sorprender por los paisajes y atractivos turísticos que acompañan este recorrido hacia una de las maravillas del mundo: Machu Picchu.</desc>
+    <category lang="es">- Cusco, aroma con montañas de café</category>
   </programme>
   <programme start="20261204190000 -0500" stop="20261204200000 -0500" channel="tv-peru.pe">
-    <title lang="es">GeoMundo</title>
-    <desc lang="es">Un programa que funciona de ventana para echar un vistazo al mundo y sus conflictos internacionales con un análisis profundo, por medio de conversaciones, informes y diversas entrevistas con expertos y protagonistas de los hechos.</desc>
-    <category lang="es">Político</category>
+    <title lang="es">En pared</title>
+    <desc lang="es">Lucho Trisano y Joanna Boloña presentan las noticias más importantes de las distintas disciplinas deportivas.</desc>
+    <category lang="es">En pared</category>
   </programme>
   <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="tv-peru.pe">
     <title lang="es">Hora central</title>
@@ -3501,544 +3411,519 @@
     <desc lang="es">Lucho Trisano y Joanna Boloña presentan las noticias más importantes de las distintas disciplinas deportivas.</desc>
     <category lang="es">En pared</category>
   </programme>
-  <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="tv-peru.pe">
-    <title lang="es">Jiwasanaka</title>
-    <desc lang="es">La información actual con las características culturales de la Gran Nación Aimara.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205053000 -0500" stop="20261205060000 -0500" channel="tv-peru.pe">
-    <title lang="es">Ñuqanchik</title>
-    <desc lang="es">Espacio que tiene la intención de llevar actualidad a cuatro millones de peruanos que son quechua hablantes. Un compromiso con el fomento de la educación intercultural, para así llevar más y mejor información a todos los peruanos.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205060000 -0500" stop="20261205083000 -0500" channel="tv-peru.pe">
-    <title lang="es">Primera hora</title>
-    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205083000 -0500" stop="20261205090000 -0500" channel="tv-peru.pe">
-    <title lang="es">Deporte Express</title>
-    <desc lang="es">Las noticias más importantes de la jornada y lo más reciente que publican los astros del deporte en sus redes sociales. A través del espacio, el público podrá acceder a todo lo que necesita saber sobre el deporte y sus protagonistas.</desc>
-    <category lang="es">Deporte Express</category>
-  </programme>
-  <programme start="20261205090000 -0500" stop="20261205100000 -0500" channel="tv-peru.pe">
-    <title lang="es">Chicos IPe</title>
-    <desc lang="es">Te invitamos a descubrir un mundo lleno de aventuras, imaginación, historias y muchísima diversión. Explora, visita lugares nuevos, canta, baila, juega y disfruta de ser parte de nosotros.</desc>
-    <category lang="es">Entretenimientos</category>
-  </programme>
-  <programme start="20261205100000 -0500" stop="20261205120000 -0500" channel="tv-peru.pe">
-    <title lang="es">Más conectados</title>
-    <desc lang="es">Música, cocina, salud, empoderamiento femenino y mucho más en un programa de entretenimientos. .</desc>
-    <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="tv-peru.pe">
-    <title lang="es">Regiones ahora</title>
-    <desc lang="es">Un programa que acercalo más reciente e importante de todo el país para que el público se informe. El presentador Rony Mellán aborda todo tipo de tópicos acerca del acontecer nacional e internacional.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="tv-peru.pe">
-    <title lang="es">Noticias ahora</title>
-    <desc lang="es">Fiorella León y Alex Vigo presentan las noticias más destacadas de la agenda nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205140000 -0500" stop="20261205150000 -0500" channel="tv-peru.pe">
-    <title lang="es">Jiwasanaka / Ñuqanchik</title>
-    <desc lang="es">Noticieros en lenguas originarias.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261205150000 -0500" stop="20261205160000 -0500" channel="tv-peru.pe">
-    <title lang="es">Prevención y acción - Fenómeno El Niño</title>
-    <desc lang="es">Programa informativo para brindar orientación clara sobre cómo afrontar el fenómeno climático.</desc>
-    <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261205160000 -0500" stop="20261205170000 -0500" channel="tv-peru.pe">
-    <title lang="es">Aliados por la seguridad</title>
-    <desc lang="es">Segmento periodístico donde no solo conocerá el fino trabajo policial desde el inicio de la investigación, sino donde usted será pieza clave para combatir la delincuencia con reportajes, informes e imágenes exclusivas.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="tv-peru.pe">
-    <title lang="es">Torneo Infantil Sportmanía</title>
-    <desc lang="es">Vive toda la emoción de los partidos del Torneo Infantil Sportmanía en su edición del 2026. Esta competencia reúne a equipos de niños de distintas categorías formativas para fomentar la integración.</desc>
-    <category lang="es">Torneo Infantil Sportmanía</category>
-  </programme>
-  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="tv-peru.pe">
-    <title lang="es">Reportaje al Perú</title>
-    <desc lang="es">Descubre los secretos del café cusqueño, conoce el trabajo de sus productores y déjate sorprender por los paisajes y atractivos turísticos que acompañan este recorrido hacia una de las maravillas del mundo: Machu Picchu.</desc>
-    <category lang="es">- Cusco, aroma con montañas de café</category>
-  </programme>
-  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="tv-peru.pe">
-    <title lang="es">En pared</title>
-    <desc lang="es">Lucho Trisano y Joanna Boloña presentan las noticias más importantes de las distintas disciplinas deportivas.</desc>
-    <category lang="es">En pared</category>
-  </programme>
-  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="tv-peru.pe">
-    <title lang="es">Hora central</title>
-    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261205210000 -0500" stop="20261205220000 -0500" channel="tv-peru.pe">
-    <title lang="es">En pared</title>
-    <desc lang="es">Lucho Trisano y Joanna Boloña presentan las noticias más importantes de las distintas disciplinas deportivas.</desc>
-    <category lang="es">En pared</category>
-  </programme>
-  <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="tv-peru.pe">
-    <title lang="es">El Congreso informa</title>
-    <desc lang="es">Desarrollo de los temas más importantes del hemiciclo. Entrevistas a los involucrados en la noticia e incluso análisis de los hechos que suceden en el Congreso y quienes participan de él.</desc>
-    <category lang="es">Político</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261206000000 -0500" channel="tv-peru.pe">
-    <title lang="es">Aliados por la seguridad</title>
-    <desc lang="es">Segmento periodístico donde no solo conocerá el fino trabajo policial desde el inicio de la investigación, sino donde usted será pieza clave para combatir la delincuencia con reportajes, informes e imágenes exclusivas.</desc>
-    <category lang="es">Periodístico</category>
-  </programme>
-  <programme start="20261206000000 -0500" stop="20261206010000 -0500" channel="tv-peru.pe">
-    <title lang="es">TVPerú Norte - Noticiero regional</title>
-    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261206010000 -0500" stop="20261206020000 -0500" channel="tv-peru.pe">
-    <title lang="es">TVPerú Sur - Noticiero regional</title>
-    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261206020000 -0500" stop="20261206030000 -0500" channel="tv-peru.pe">
-    <title lang="es">TVPerú Oriente - Noticiero regional</title>
-    <desc lang="es">Siga las principales noticias de Perú y del mundo y comience la semana bien informado.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261206030000 -0500" stop="20261206040000 -0500" channel="tv-peru.pe">
-    <title lang="es">TVPerú centro - Noticiero regional</title>
-    <desc lang="es">Noticias, cultura y actualidad de las regiones de Junín, Huánuco, Pasco, Huancavelica, Ayacucho y Áncash.</desc>
-    <category lang="es">Noticiero</category>
-  </programme>
-  <programme start="20261206040000 -0500" stop="20261206050000 -0500" channel="tv-peru.pe">
-    <title lang="es">En pared</title>
-    <desc lang="es">Lucho Trisano y Joanna Boloña presentan las noticias más importantes de las distintas disciplinas deportivas.</desc>
-    <category lang="es">En pared</category>
-  </programme>
-  <programme start="20261206050000 -0500" stop="20261206070000 -0500" channel="tv-peru.pe">
+  <programme start="20261205050000 -0500" stop="20261205060000 -0500" channel="tv-peru.pe">
     <title lang="es">Miski Takiy</title>
     <desc lang="es">Krismers Baca conduce un espacio dedicado a la música andina tradicional y contemporánea. El objetivo del programa es dinfundir y revalorizar las expresiones musicales autóctonas de Perú a través de las presentaciones de diversos artistas.</desc>
     <category lang="es">Musical</category>
   </programme>
-  <programme start="20261203230000 -0500" stop="20261204010000 -0500" channel="peru-magico.pe">
+  <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="tv-peru.pe">
+    <title lang="es">Ashiañane</title>
+    <desc lang="es">Ashi Añane es el primer magazine intercultural bilingüe en lengua asháninka hecho por y para peruanos amazónicos, que aborda temas relacionados a su desarrollo social, cultural, musical, sabiduría ancestral y todo aquello que les interese.</desc>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205070000 -0500" stop="20261205090000 -0500" channel="tv-peru.pe">
+    <title lang="es">Primera hora</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205090000 -0500" stop="20261205100000 -0500" channel="tv-peru.pe">
+    <title lang="es">Presencia cultural</title>
+    <desc lang="es">Segmento que brinda la oportunidad de conocer el patrimonio histórico, así como también los valores artísticos y culturales del Perú. Asimismo, trata de reflejar la actividad típica de sus ciudades, buscando resaltar su importancia.</desc>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261205100000 -0500" stop="20261205103000 -0500" channel="tv-peru.pe">
+    <title lang="es">Sin barreras</title>
+    <desc lang="es">Segmento dirigido a los ciudadanos con discapacidad que busca promover sus derechos y lograr un cambio de actitud contra la indiferencia.</desc>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205103000 -0500" stop="20261205110000 -0500" channel="tv-peru.pe">
+    <title lang="es">Sin barreras</title>
+    <desc lang="es">Segmento dirigido a los ciudadanos con discapacidad que busca promover sus derechos y lograr un cambio de actitud contra la indiferencia.</desc>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="tv-peru.pe">
+    <title lang="es">A cuatro tiempos</title>
+    <desc lang="es">Un programa en donde aprenderemos más sobre nuestro Caballo Peruano de Paso y sus tradiciones.</desc>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="tv-peru.pe">
+    <title lang="es">Noticias ahora</title>
+    <desc lang="es">Fiorella León y Alex Vigo presentan las noticias más destacadas de la agenda nacional e internacional. A través del trabajo de periodistas, reporteros y expertos, el público podrá informarse al completo.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="tv-peru.pe">
+    <title lang="es">China antes China</title>
+    <desc lang="es" />
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205140000 -0500" stop="20261205160000 -0500" channel="tv-peru.pe">
+    <title lang="es">Miski Takiy</title>
+    <desc lang="es">Krismers Baca conduce un espacio dedicado a la música andina tradicional y contemporánea. El objetivo del programa es dinfundir y revalorizar las expresiones musicales autóctonas de Perú a través de las presentaciones de diversos artistas.</desc>
+    <category lang="es">- Amaranta / Celinda Vargas / Las chicas indomables y orquesta</category>
+  </programme>
+  <programme start="20261205160000 -0500" stop="20261205170000 -0500" channel="tv-peru.pe">
+    <title lang="es">Reportaje al Perú</title>
+    <desc lang="es">Un recorrido por Máncora, un paraíso costero rodeado de palmeras y un increíble mar. Además, se exploran diversos deportes de aventura y la actividades nocturnas de este destino.</desc>
+    <category lang="es">- Máncora, destino soñado</category>
+  </programme>
+  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="tv-peru.pe">
+    <title lang="es">Sucedió en el Perú</title>
+    <desc lang="es">Segmento de historia, único en su género, dedicado a reseñar los acontecimientos más importantes en el desarrollo socioeconómico y cultural del Perú, siendo un puente entre los conocimientos de especialistas y el público en general.</desc>
+    <category lang="es">- Federico Kauffmann Doig pasión por el pasado</category>
+  </programme>
+  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="tv-peru.pe">
+    <title lang="es">Con sabor a Perú</title>
+    <desc lang="es">El chef Israel Laura nos invita a diferentes lugares del Perú para descubrir historias, personajes, recetas y a experimentar con nuevos sabores y alimentos.</desc>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="tv-peru.pe">
+    <title lang="es">Hora central</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="tv-peru.pe">
+    <title lang="es">Deporte Express</title>
+    <desc lang="es">Las noticias más importantes de la jornada y lo más reciente que publican los astros del deporte en sus redes sociales. A través del espacio, el público podrá acceder a todo lo que necesita saber sobre el deporte y sus protagonistas.</desc>
+    <category lang="es">Deporte Express</category>
+  </programme>
+  <programme start="20261205210000 -0500" stop="20261205220000 -0500" channel="tv-peru.pe">
+    <title lang="es">Sonidos del mundo</title>
+    <desc lang="es">Un espacio dedicado a la difusión de la música, la identidad y la diversidad cultural.</desc>
+    <category lang="es">- Yuri Juárez guitarra peruana</category>
+  </programme>
+  <programme start="20261205220000 -0500" stop="20261206000000 -0500" channel="tv-peru.pe">
+    <title lang="es">Teatro en grande</title>
+    <desc lang="es">Este espacio llevará al público conciertos, obras teatrales, danzas, entre otros, que debido a la crisis sanitaria, se realizan a puerta cerrada en el Gran Teatro Nacional.</desc>
+    <category lang="es">- 25 años de cosa nuestra</category>
+  </programme>
+  <programme start="20261206000000 -0500" stop="20261206010000 -0500" channel="tv-peru.pe">
+    <title lang="es">Reportaje al Perú</title>
+    <desc lang="es">Segmento que cumple con las aspiraciones de todos los peruanos que quieren ver reflejada en la pantalla la inmensidad del país, a través de sus imponentes paisajes, su historia y sus costumbres. Promueve el turismo e integra al Estado.</desc>
+    <category lang="es">Turismo</category>
+  </programme>
+  <programme start="20261206010000 -0500" stop="20261206020000 -0500" channel="tv-peru.pe">
+    <title lang="es">Sucedió en el Perú</title>
+    <desc lang="es">Segmento de historia, único en su género, dedicado a reseñar los acontecimientos más importantes en el desarrollo socioeconómico y cultural del Perú, siendo un puente entre los conocimientos de especialistas y el público en general.</desc>
+    <category lang="es">Educativo</category>
+  </programme>
+  <programme start="20261206020000 -0500" stop="20261206030000 -0500" channel="tv-peru.pe">
+    <title lang="es">Con sabor a Perú</title>
+    <desc lang="es">El chef Israel Laura nos invita a diferentes lugares del Perú para descubrir historias, personajes, recetas y a experimentar con nuevos sabores y alimentos.</desc>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261206030000 -0500" stop="20261206040000 -0500" channel="tv-peru.pe">
+    <title lang="es">Sonidos del mundo</title>
+    <desc lang="es">Un espacio dedicado a la difusión de la música, la identidad y la diversidad cultural.</desc>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261206040000 -0500" stop="20261206060000 -0500" channel="tv-peru.pe">
+    <title lang="es">Miski Takiy</title>
+    <desc lang="es">Krismers Baca conduce un espacio dedicado a la música andina tradicional y contemporánea. El objetivo del programa es dinfundir y revalorizar las expresiones musicales autóctonas de Perú a través de las presentaciones de diversos artistas.</desc>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261203000000 -0500" stop="20261203020000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203010000 -0500" stop="20261203013000 -0500" channel="peru-magico.pe">
+  <programme start="20261203020000 -0500" stop="20261203023000 -0500" channel="peru-magico.pe">
     <title lang="es">Full Ruedas</title>
     <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203013000 -0500" stop="20261203023000 -0500" channel="peru-magico.pe">
+  <programme start="20261203023000 -0500" stop="20261203033000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261203023000 -0500" stop="20261203030000 -0500" channel="peru-magico.pe">
-    <title lang="es">La 4ta pantalla</title>
-    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261203030000 -0500" stop="20261203033000 -0500" channel="peru-magico.pe">
-    <title lang="es">Ximena en Casa</title>
-    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203033000 -0500" stop="20261203040000 -0500" channel="peru-magico.pe">
-    <title lang="es">Más rico</title>
-    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
+    <title lang="es">La 4ta pantalla</title>
+    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203040000 -0500" stop="20261203043000 -0500" channel="peru-magico.pe">
-    <title lang="es">Entre cuchillos y fuego</title>
-    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
+    <title lang="es">Ximena en Casa</title>
+    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203043000 -0500" stop="20261203050000 -0500" channel="peru-magico.pe">
-    <title lang="es">Dulces Secretos</title>
-    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261203050000 -0500" stop="20261203080000 -0500" channel="peru-magico.pe">
-    <title lang="es">N Noticias</title>
-    <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261203080000 -0500" stop="20261203083000 -0500" channel="peru-magico.pe">
     <title lang="es">Más rico</title>
     <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203083000 -0500" stop="20261203090000 -0500" channel="peru-magico.pe">
-    <title lang="es">Ximena en Casa</title>
-    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
+  <programme start="20261203050000 -0500" stop="20261203053000 -0500" channel="peru-magico.pe">
+    <title lang="es">Entre cuchillos y fuego</title>
+    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261203053000 -0500" stop="20261203060000 -0500" channel="peru-magico.pe">
+    <title lang="es">Dulces Secretos</title>
+    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261203060000 -0500" stop="20261203090000 -0500" channel="peru-magico.pe">
+    <title lang="es">N Noticias</title>
+    <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203090000 -0500" stop="20261203093000 -0500" channel="peru-magico.pe">
-    <title lang="es">Celebra Perú</title>
-    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+    <title lang="es">Más rico</title>
+    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203093000 -0500" stop="20261203100000 -0500" channel="peru-magico.pe">
+    <title lang="es">Ximena en Casa</title>
+    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261203100000 -0500" stop="20261203103000 -0500" channel="peru-magico.pe">
+    <title lang="es">Celebra Perú</title>
+    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261203103000 -0500" stop="20261203110000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203100000 -0500" stop="20261203110000 -0500" channel="peru-magico.pe">
+  <programme start="20261203110000 -0500" stop="20261203120000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203110000 -0500" stop="20261203113000 -0500" channel="peru-magico.pe">
+  <programme start="20261203120000 -0500" stop="20261203123000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203113000 -0500" stop="20261203123000 -0500" channel="peru-magico.pe">
+  <programme start="20261203123000 -0500" stop="20261203133000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203123000 -0500" stop="20261203130000 -0500" channel="peru-magico.pe">
+  <programme start="20261203133000 -0500" stop="20261203140000 -0500" channel="peru-magico.pe">
     <title lang="es">La gran despensa</title>
     <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203130000 -0500" stop="20261203160000 -0500" channel="peru-magico.pe">
+  <programme start="20261203140000 -0500" stop="20261203170000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261203160000 -0500" stop="20261203163000 -0500" channel="peru-magico.pe">
-    <title lang="es">Dulces Secretos</title>
-    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261203163000 -0500" stop="20261203170000 -0500" channel="peru-magico.pe">
-    <title lang="es">La gran despensa</title>
-    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203170000 -0500" stop="20261203173000 -0500" channel="peru-magico.pe">
-    <title lang="es">Celebra Perú</title>
-    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+    <title lang="es">Dulces Secretos</title>
+    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203173000 -0500" stop="20261203180000 -0500" channel="peru-magico.pe">
-    <title lang="es">Cocina en un Toque</title>
-    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
+    <title lang="es">La gran despensa</title>
+    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203180000 -0500" stop="20261203190000 -0500" channel="peru-magico.pe">
-    <title lang="es">Wantan digital</title>
-    <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
+  <programme start="20261203180000 -0500" stop="20261203183000 -0500" channel="peru-magico.pe">
+    <title lang="es">Celebra Perú</title>
+    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261203183000 -0500" stop="20261203190000 -0500" channel="peru-magico.pe">
+    <title lang="es">Cocina en un Toque</title>
+    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203190000 -0500" stop="20261203200000 -0500" channel="peru-magico.pe">
-    <title lang="es">Primero a las 8</title>
-    <desc lang="es">Programación de Primero a las 8 por Perú Mágico.</desc>
+    <title lang="es">Wantan digital</title>
+    <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203200000 -0500" stop="20261203210000 -0500" channel="peru-magico.pe">
+    <title lang="es">Primero a las 8</title>
+    <desc lang="es">Programación de Primero a las 8 por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261203210000 -0500" stop="20261203220000 -0500" channel="peru-magico.pe">
     <title lang="es">2021 con Mávila Huertas</title>
     <desc lang="es">Programación de 2021 con Mávila Huertas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203210000 -0500" stop="20261203223000 -0500" channel="peru-magico.pe">
+  <programme start="20261203220000 -0500" stop="20261203233000 -0500" channel="peru-magico.pe">
     <title lang="es">Al ángulo</title>
     <desc lang="es">Programación de Al ángulo por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203223000 -0500" stop="20261203230000 -0500" channel="peru-magico.pe">
+  <programme start="20261203233000 -0500" stop="20261204000000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261203230000 -0500" stop="20261204010000 -0500" channel="peru-magico.pe">
+  <programme start="20261204000000 -0500" stop="20261204020000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204230000 -0500" stop="20261205010000 -0500" channel="peru-magico.pe">
-    <title lang="es">Fútbol Peruano Primera División</title>
-    <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204010000 -0500" stop="20261204013000 -0500" channel="peru-magico.pe">
+  <programme start="20261204020000 -0500" stop="20261204023000 -0500" channel="peru-magico.pe">
     <title lang="es">Full Ruedas</title>
     <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204013000 -0500" stop="20261204023000 -0500" channel="peru-magico.pe">
+  <programme start="20261204023000 -0500" stop="20261204033000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204023000 -0500" stop="20261204030000 -0500" channel="peru-magico.pe">
-    <title lang="es">La 4ta pantalla</title>
-    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204030000 -0500" stop="20261204033000 -0500" channel="peru-magico.pe">
-    <title lang="es">Ximena en Casa</title>
-    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261204033000 -0500" stop="20261204040000 -0500" channel="peru-magico.pe">
-    <title lang="es">Más rico</title>
-    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
+    <title lang="es">La 4ta pantalla</title>
+    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261204040000 -0500" stop="20261204043000 -0500" channel="peru-magico.pe">
-    <title lang="es">Entre cuchillos y fuego</title>
-    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204043000 -0500" stop="20261204050000 -0500" channel="peru-magico.pe">
-    <title lang="es">Dulces Secretos</title>
-    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204050000 -0500" stop="20261204080000 -0500" channel="peru-magico.pe">
-    <title lang="es">N Noticias</title>
-    <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204080000 -0500" stop="20261204083000 -0500" channel="peru-magico.pe">
-    <title lang="es">Más rico</title>
-    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204083000 -0500" stop="20261204090000 -0500" channel="peru-magico.pe">
     <title lang="es">Ximena en Casa</title>
     <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204090000 -0500" stop="20261204093000 -0500" channel="peru-magico.pe">
-    <title lang="es">Celebra Perú</title>
-    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+  <programme start="20261204043000 -0500" stop="20261204050000 -0500" channel="peru-magico.pe">
+    <title lang="es">Más rico</title>
+    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204093000 -0500" stop="20261204100000 -0500" channel="peru-magico.pe">
+  <programme start="20261204050000 -0500" stop="20261204053000 -0500" channel="peru-magico.pe">
+    <title lang="es">Entre cuchillos y fuego</title>
+    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204053000 -0500" stop="20261204060000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204100000 -0500" stop="20261204110000 -0500" channel="peru-magico.pe">
-    <title lang="es">Wantan digital</title>
-    <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204110000 -0500" stop="20261204113000 -0500" channel="peru-magico.pe">
-    <title lang="es">La 4ta pantalla</title>
-    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204113000 -0500" stop="20261204123000 -0500" channel="peru-magico.pe">
-    <title lang="es">Jamás perfectas</title>
-    <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204123000 -0500" stop="20261204130000 -0500" channel="peru-magico.pe">
-    <title lang="es">La gran despensa</title>
-    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204130000 -0500" stop="20261204160000 -0500" channel="peru-magico.pe">
+  <programme start="20261204060000 -0500" stop="20261204090000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204160000 -0500" stop="20261204163000 -0500" channel="peru-magico.pe">
-    <title lang="es">Dulces Secretos</title>
-    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
+  <programme start="20261204090000 -0500" stop="20261204093000 -0500" channel="peru-magico.pe">
+    <title lang="es">Más rico</title>
+    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204163000 -0500" stop="20261204170000 -0500" channel="peru-magico.pe">
-    <title lang="es">La gran despensa</title>
-    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
+  <programme start="20261204093000 -0500" stop="20261204100000 -0500" channel="peru-magico.pe">
+    <title lang="es">Ximena en Casa</title>
+    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204170000 -0500" stop="20261204173000 -0500" channel="peru-magico.pe">
+  <programme start="20261204100000 -0500" stop="20261204103000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204173000 -0500" stop="20261204180000 -0500" channel="peru-magico.pe">
-    <title lang="es">Cocina en un Toque</title>
-    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
+  <programme start="20261204103000 -0500" stop="20261204110000 -0500" channel="peru-magico.pe">
+    <title lang="es">Dulces Secretos</title>
+    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204180000 -0500" stop="20261204190000 -0500" channel="peru-magico.pe">
+  <programme start="20261204110000 -0500" stop="20261204120000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204190000 -0500" stop="20261204200000 -0500" channel="peru-magico.pe">
-    <title lang="es">Primero a las 8</title>
-    <desc lang="es">Programación de Primero a las 8 por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="peru-magico.pe">
-    <title lang="es">2021 con Mávila Huertas</title>
-    <desc lang="es">Programación de 2021 con Mávila Huertas por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204210000 -0500" stop="20261204223000 -0500" channel="peru-magico.pe">
-    <title lang="es">Al ángulo</title>
-    <desc lang="es">Programación de Al ángulo por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261204223000 -0500" stop="20261204230000 -0500" channel="peru-magico.pe">
+  <programme start="20261204120000 -0500" stop="20261204123000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261204230000 -0500" stop="20261205010000 -0500" channel="peru-magico.pe">
+  <programme start="20261204123000 -0500" stop="20261204133000 -0500" channel="peru-magico.pe">
+    <title lang="es">Jamás perfectas</title>
+    <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204133000 -0500" stop="20261204140000 -0500" channel="peru-magico.pe">
+    <title lang="es">La gran despensa</title>
+    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204140000 -0500" stop="20261204170000 -0500" channel="peru-magico.pe">
+    <title lang="es">N Noticias</title>
+    <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204170000 -0500" stop="20261204173000 -0500" channel="peru-magico.pe">
+    <title lang="es">Dulces Secretos</title>
+    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204173000 -0500" stop="20261204180000 -0500" channel="peru-magico.pe">
+    <title lang="es">La gran despensa</title>
+    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204180000 -0500" stop="20261204183000 -0500" channel="peru-magico.pe">
+    <title lang="es">Celebra Perú</title>
+    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204183000 -0500" stop="20261204190000 -0500" channel="peru-magico.pe">
+    <title lang="es">Cocina en un Toque</title>
+    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204190000 -0500" stop="20261204200000 -0500" channel="peru-magico.pe">
+    <title lang="es">Wantan digital</title>
+    <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204200000 -0500" stop="20261204210000 -0500" channel="peru-magico.pe">
+    <title lang="es">Primero a las 8</title>
+    <desc lang="es">Programación de Primero a las 8 por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204210000 -0500" stop="20261204220000 -0500" channel="peru-magico.pe">
+    <title lang="es">2021 con Mávila Huertas</title>
+    <desc lang="es">Programación de 2021 con Mávila Huertas por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204220000 -0500" stop="20261204233000 -0500" channel="peru-magico.pe">
+    <title lang="es">Al ángulo</title>
+    <desc lang="es">Programación de Al ángulo por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261204233000 -0500" stop="20261205000000 -0500" channel="peru-magico.pe">
+    <title lang="es">La 4ta pantalla</title>
+    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261205000000 -0500" stop="20261205020000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205230000 -0500" stop="20261206010000 -0500" channel="peru-magico.pe">
-    <title lang="es">Fútbol Peruano Primera División</title>
-    <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261205010000 -0500" stop="20261205013000 -0500" channel="peru-magico.pe">
+  <programme start="20261205020000 -0500" stop="20261205023000 -0500" channel="peru-magico.pe">
     <title lang="es">Full Ruedas</title>
     <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205013000 -0500" stop="20261205023000 -0500" channel="peru-magico.pe">
+  <programme start="20261205023000 -0500" stop="20261205033000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205023000 -0500" stop="20261205030000 -0500" channel="peru-magico.pe">
+  <programme start="20261205033000 -0500" stop="20261205040000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205030000 -0500" stop="20261205033000 -0500" channel="peru-magico.pe">
+  <programme start="20261205040000 -0500" stop="20261205043000 -0500" channel="peru-magico.pe">
     <title lang="es">Ximena en Casa</title>
     <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205033000 -0500" stop="20261205040000 -0500" channel="peru-magico.pe">
+  <programme start="20261205043000 -0500" stop="20261205050000 -0500" channel="peru-magico.pe">
     <title lang="es">Más rico</title>
     <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205040000 -0500" stop="20261205043000 -0500" channel="peru-magico.pe">
+  <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="peru-magico.pe">
     <title lang="es">Entre cuchillos y fuego</title>
     <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205043000 -0500" stop="20261205050000 -0500" channel="peru-magico.pe">
+  <programme start="20261205053000 -0500" stop="20261205060000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205050000 -0500" stop="20261205080000 -0500" channel="peru-magico.pe">
+  <programme start="20261205060000 -0500" stop="20261205090000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205080000 -0500" stop="20261205083000 -0500" channel="peru-magico.pe">
+  <programme start="20261205090000 -0500" stop="20261205093000 -0500" channel="peru-magico.pe">
     <title lang="es">Más rico</title>
     <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205083000 -0500" stop="20261205090000 -0500" channel="peru-magico.pe">
+  <programme start="20261205093000 -0500" stop="20261205100000 -0500" channel="peru-magico.pe">
     <title lang="es">Ximena en Casa</title>
     <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205090000 -0500" stop="20261205093000 -0500" channel="peru-magico.pe">
+  <programme start="20261205100000 -0500" stop="20261205103000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205093000 -0500" stop="20261205100000 -0500" channel="peru-magico.pe">
+  <programme start="20261205103000 -0500" stop="20261205110000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205100000 -0500" stop="20261205110000 -0500" channel="peru-magico.pe">
+  <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205110000 -0500" stop="20261205113000 -0500" channel="peru-magico.pe">
+  <programme start="20261205120000 -0500" stop="20261205123000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205113000 -0500" stop="20261205123000 -0500" channel="peru-magico.pe">
+  <programme start="20261205123000 -0500" stop="20261205133000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205123000 -0500" stop="20261205130000 -0500" channel="peru-magico.pe">
+  <programme start="20261205133000 -0500" stop="20261205140000 -0500" channel="peru-magico.pe">
     <title lang="es">La gran despensa</title>
     <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205130000 -0500" stop="20261205160000 -0500" channel="peru-magico.pe">
+  <programme start="20261205140000 -0500" stop="20261205170000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205160000 -0500" stop="20261205163000 -0500" channel="peru-magico.pe">
+  <programme start="20261205170000 -0500" stop="20261205173000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205163000 -0500" stop="20261205170000 -0500" channel="peru-magico.pe">
+  <programme start="20261205173000 -0500" stop="20261205180000 -0500" channel="peru-magico.pe">
     <title lang="es">La gran despensa</title>
     <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205170000 -0500" stop="20261205173000 -0500" channel="peru-magico.pe">
+  <programme start="20261205180000 -0500" stop="20261205183000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205173000 -0500" stop="20261205180000 -0500" channel="peru-magico.pe">
+  <programme start="20261205183000 -0500" stop="20261205190000 -0500" channel="peru-magico.pe">
     <title lang="es">Cocina en un Toque</title>
     <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="peru-magico.pe">
+  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="peru-magico.pe">
+  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="peru-magico.pe">
     <title lang="es">Primero a las 8</title>
     <desc lang="es">Programación de Primero a las 8 por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="peru-magico.pe">
+  <programme start="20261205210000 -0500" stop="20261205220000 -0500" channel="peru-magico.pe">
     <title lang="es">2021 con Mávila Huertas</title>
     <desc lang="es">Programación de 2021 con Mávila Huertas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205210000 -0500" stop="20261205223000 -0500" channel="peru-magico.pe">
+  <programme start="20261205220000 -0500" stop="20261205233000 -0500" channel="peru-magico.pe">
     <title lang="es">Al ángulo</title>
     <desc lang="es">Programación de Al ángulo por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261205223000 -0500" stop="20261205230000 -0500" channel="peru-magico.pe">
+  <programme start="20261205233000 -0500" stop="20261206000000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261206010000 -0500" channel="peru-magico.pe">
-    <title lang="es">Fútbol Peruano Primera División</title>
-    <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261203000000 -0500" stop="20261203060000 -0500" channel="global-tv.pe">
@@ -5142,8 +5027,8 @@
     <category lang="es">Deportes</category>
   </programme>
   <programme start="20261203060000 -0500" stop="20261203070000 -0500" channel="bh-tv.pe">
-    <title lang="es">Tiempo de gracia</title>
-    <desc lang="es">Preparamos nuestros corazones para una noche especial en la presencia de Dios, con la conducción del Rev. Pastor Pablo Castro.</desc>
+    <title lang="es">Esperanza de salvación</title>
+    <desc lang="es">Encuentra salvación en Jesús. Desde la ciudad de Madrid - España, el Reverendo Carlos Medina llega a tí, con el mensaje de esperanza que tanto anhela tu alma.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261203070000 -0500" stop="20261203080000 -0500" channel="bh-tv.pe">
@@ -5167,9 +5052,9 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261203110000 -0500" stop="20261203120000 -0500" channel="bh-tv.pe">
-    <title lang="es">Batalla cultural</title>
-    <desc lang="es">Un espacio cuyo objetivo es el de informar y dialogar la coyuntura social, cultural y política de América latina.</desc>
-    <category lang="es">Interés general</category>
+    <title lang="es">Respuesta en Génesis</title>
+    <desc lang="es">Acompáñanos en este momento de fe, reflexión y oración.</desc>
+    <category lang="es">Religioso</category>
   </programme>
   <programme start="20261203120000 -0500" stop="20261203130000 -0500" channel="bh-tv.pe">
     <title lang="es">Informativo</title>
@@ -5187,7 +5072,7 @@
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261203150000 -0500" stop="20261203160000 -0500" channel="bh-tv.pe">
-    <title lang="es">El camino de fe</title>
+    <title lang="es">Momento de sentir</title>
     <desc lang="es">Acompáñanos en este momento de fe, reflexión y oración.</desc>
     <category lang="es">Religioso</category>
   </programme>
@@ -5227,13 +5112,13 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261203220000 -0500" stop="20261203230000 -0500" channel="bh-tv.pe">
-    <title lang="es">Cambio de vida</title>
-    <desc lang="es">Un programa que presenta historias de vida atravesadas por la fe en Dios y la esperanza. El público podrá atestiguar el relato de diversas personas que han logrado superar obstáculos y encausar sus vidas.</desc>
+    <title lang="es">Una voz de alerta</title>
+    <desc lang="es">Un espacio de contenido religioso para reflexionar, orar y conectar con la fe y la espiritualidad.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261203230000 -0500" stop="20261204000000 -0500" channel="bh-tv.pe">
-    <title lang="es">A la luz de la palabra</title>
-    <desc lang="es">El reverendo Ricardo Esquivel te invita a conocer en este especial las sagradas escrituras mediante reflexiones y meditaciones que ahondan en el misterio de la fe, así como también en el plan de salvación del creador.</desc>
+    <title lang="es">Mujeres de ayer y hoy</title>
+    <desc lang="es">Mujeres del Ayer y Hoy es más que un programa televisivo; es una propuesta edificante que llega desde Chile, bajo la conducción de la Hna. Maritza Montoya, con el propósito de fortalecer espiritualmente a las mujeres.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261204000000 -0500" stop="20261204003000 -0500" channel="bh-tv.pe">
@@ -5282,8 +5167,8 @@
     <category lang="es">Concierto</category>
   </programme>
   <programme start="20261204060000 -0500" stop="20261204070000 -0500" channel="bh-tv.pe">
-    <title lang="es">Esperanza de salvación</title>
-    <desc lang="es">Encuentra salvación en Jesús. Desde la ciudad de Madrid - España, el Reverendo Carlos Medina llega a tí, con el mensaje de esperanza que tanto anhela tu alma.</desc>
+    <title lang="es">Palabras de vida eterna</title>
+    <desc lang="es">Acompaña al reverendo Lima en esta edición en la cual presenta palabras de aliento, motivación e inspiración basadas en los mensajes de las sagradas escrituras, para que conozcas el propósito que Dios tiene reservado para ti.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261204070000 -0500" stop="20261204080000 -0500" channel="bh-tv.pe">
@@ -5307,9 +5192,9 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261204110000 -0500" stop="20261204120000 -0500" channel="bh-tv.pe">
-    <title lang="es">Respuesta en Génesis</title>
-    <desc lang="es">Acompáñanos en este momento de fe, reflexión y oración.</desc>
-    <category lang="es">Religioso</category>
+    <title lang="es">Batalla cultural</title>
+    <desc lang="es">Un espacio cuyo objetivo es el de informar y dialogar la coyuntura social, cultural y política de América latina.</desc>
+    <category lang="es">Interés general</category>
   </programme>
   <programme start="20261204120000 -0500" stop="20261204130000 -0500" channel="bh-tv.pe">
     <title lang="es">Informativo</title>
@@ -5327,8 +5212,8 @@
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261204150000 -0500" stop="20261204160000 -0500" channel="bh-tv.pe">
-    <title lang="es">Momento de sentir</title>
-    <desc lang="es">Acompáñanos en este momento de fe, reflexión y oración.</desc>
+    <title lang="es">Palabras de vida eterna</title>
+    <desc lang="es">Acompaña al reverendo Lima en esta edición en la cual presenta palabras de aliento, motivación e inspiración basadas en los mensajes de las sagradas escrituras, para que conozcas el propósito que Dios tiene reservado para ti.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261204160000 -0500" stop="20261204170000 -0500" channel="bh-tv.pe">
@@ -5367,48 +5252,48 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261204220000 -0500" stop="20261204230000 -0500" channel="bh-tv.pe">
-    <title lang="es">Una voz de alerta</title>
+    <title lang="es">Creciendo en gracia</title>
     <desc lang="es">Un espacio de contenido religioso para reflexionar, orar y conectar con la fe y la espiritualidad.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261204230000 -0500" stop="20261205000000 -0500" channel="bh-tv.pe">
-    <title lang="es">Mujeres de ayer y hoy</title>
-    <desc lang="es">Mujeres del Ayer y Hoy es más que un programa televisivo; es una propuesta edificante que llega desde Chile, bajo la conducción de la Hna. Maritza Montoya, con el propósito de fortalecer espiritualmente a las mujeres.</desc>
+    <title lang="es">Senda de justicia</title>
+    <desc lang="es">Un espacio de contenido religioso para reflexionar y conectar con la fe y la espiritualidad.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205000000 -0500" stop="20261205003000 -0500" channel="bh-tv.pe">
-    <title lang="es">Selah Ssue</title>
-    <desc lang="es">Concierto de Selah Ssue.</desc>
-    <category lang="es">Concierto</category>
-  </programme>
-  <programme start="20261205003000 -0500" stop="20261205010000 -0500" channel="bh-tv.pe">
-    <title lang="es">Victoria cristiana</title>
-    <desc lang="es">En la voz del Presidente Internacional del MMM, el Reverendo José Soto, imparte palabras de salvación y restauración.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261205010000 -0500" stop="20261205020000 -0500" channel="bh-tv.pe">
-    <title lang="es">Casados y felices</title>
-    <desc lang="es">Varias parejas nos dan sus testimonios y reciben el consejo de la experiencia, resolviendo muchas dudas y demostrando que el matrimonio es para valientes.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261205020000 -0500" stop="20261205030000 -0500" channel="bh-tv.pe">
-    <title lang="es">Rvdo. Rodolfo González, interpretado inglés</title>
-    <desc lang="es">Un espacio en el que el pastor Rodolfo González comparte sus conocimientos sobre la fe cristiana con la audiencia. Un encuentro espiritual para sentirnos acompañados y para adquirir seguridad en los momentos difíciles.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261205030000 -0500" stop="20261205033000 -0500" channel="bh-tv.pe">
-    <title lang="es">Proyecto La Bibilia en inglés</title>
-    <desc lang="es">Espacio de contenido religioso para entender la Biblia en idioma inglés.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
-  <programme start="20261205033000 -0500" stop="20261205040000 -0500" channel="bh-tv.pe">
     <title lang="es">Musicales</title>
     <desc lang="es">Disfruta de un espacio con grandes dosis de entretenimiento, con una agenda musical variada a través de la cual podrás disfrutar de tus éxitos favoritos.</desc>
     <category lang="es">Musical</category>
   </programme>
-  <programme start="20261205040000 -0500" stop="20261205050000 -0500" channel="bh-tv.pe">
-    <title lang="es">Palabra viva y eficaz</title>
-    <desc lang="es">Un programa para reencontrarse con la calidez de Dios y sus Sagradas Enseñanzas. Un espacio de reflexión e introspección espiritual a través de la lectura e interpretación de la Palabra de Cristo.</desc>
+  <programme start="20261205003000 -0500" stop="20261205010000 -0500" channel="bh-tv.pe">
+    <title lang="es">Súper libro</title>
+    <desc lang="es">Un espacio que presenta las aventuras de dos niños que se sumergen en las páginas de un libro que los llevará por diferentes historias que conectan al hombre con el amor supremo de Dios.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205010000 -0500" stop="20261205013000 -0500" channel="bh-tv.pe">
+    <title lang="es">Historias bíblicas</title>
+    <desc lang="es">Historias bíblicas y segmentos de testimonios reales.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261205013000 -0500" stop="20261205023000 -0500" channel="bh-tv.pe">
+    <title lang="es">Preguntas y respuestas</title>
+    <desc lang="es">Espacio en donde todas las opiniones y problemáticas de la ciudadanía son escuchadas por nuestros Diputados de la Asamblea Legislativa del Distrito Federal, dando la oportunidad de tener una retroalimentación.</desc>
+    <category lang="es">Interés general</category>
+  </programme>
+  <programme start="20261205023000 -0500" stop="20261205033000 -0500" channel="bh-tv.pe">
+    <title lang="es">Victoriosas</title>
+    <desc lang="es">Un mensaje basado en la palabra de Dios para las mujeres, las cuales son importantes a su servicio. A traves del espacio, el público femenino podrá informarse sobre diversos temas de familia, espiritualidad, valores y más.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261205033000 -0500" stop="20261205043000 -0500" channel="bh-tv.pe">
+    <title lang="es">Embajadores</title>
+    <desc lang="es">Un programa de índole religioso que enseña cómo vivir para el servicio de la obra de Dios.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261205043000 -0500" stop="20261205050000 -0500" channel="bh-tv.pe">
+    <title lang="es">Historias reales</title>
+    <desc lang="es">Relatos e historias de personas que han experimentado una transformación y cambio en su vida interior a través de la presencia de Dios, con testimonios reveladores y datos impactantes.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205050000 -0500" stop="20261205053000 -0500" channel="bh-tv.pe">
@@ -5417,104 +5302,109 @@
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205053000 -0500" stop="20261205060000 -0500" channel="bh-tv.pe">
-    <title lang="es">Selah Ssue</title>
-    <desc lang="es">Concierto de Selah Ssue.</desc>
-    <category lang="es">Concierto</category>
+    <title lang="es">Musicales</title>
+    <desc lang="es">Disfruta de un espacio con grandes dosis de entretenimiento, con una agenda musical variada a través de la cual podrás disfrutar de tus éxitos favoritos.</desc>
+    <category lang="es">Musical</category>
   </programme>
   <programme start="20261205060000 -0500" stop="20261205070000 -0500" channel="bh-tv.pe">
-    <title lang="es">Palabras de vida eterna</title>
-    <desc lang="es">Acompaña al reverendo Lima en esta edición en la cual presenta palabras de aliento, motivación e inspiración basadas en los mensajes de las sagradas escrituras, para que conozcas el propósito que Dios tiene reservado para ti.</desc>
+    <title lang="es">Victoria cristiana</title>
+    <desc lang="es">En la voz del Presidente Internacional del MMM, el Reverendo José Soto, imparte palabras de salvación y restauración.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205070000 -0500" stop="20261205080000 -0500" channel="bh-tv.pe">
-    <title lang="es">Necesito un milagro</title>
-    <desc lang="es">Un programa para reencontrarse con la calidez de Dios y sus Sagradas Enseñanzas. El público podrá disfrutar de un espacio de adoración y reflexión espiritual a través de la interpretación de la Palabra de Dios.</desc>
+    <title lang="es">Ayuno: avivamiento pentecostal</title>
+    <desc lang="es">Espacio de índole religioso que tiene su punto de encuentro en la Iglesia y en la palabra de Jesús.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205080000 -0500" stop="20261205090000 -0500" channel="bh-tv.pe">
-    <title lang="es">Con el pie derecho</title>
-    <desc lang="es">Josh Dubin está encantado de pasar de la educación en el hogar a la enseñanza pública, y ser el único niño con una pierna ortopédica es un reto al que está dispuesto a enfrentarse</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261205090000 -0500" stop="20261205100000 -0500" channel="bh-tv.pe">
-    <title lang="es">Hablemos de salud</title>
-    <desc lang="es">Hablemos de Salud es un programa médico, donde diversos especialistas de la salud brindan consejos de manera dinámica, espontánea e informativa.</desc>
-    <category lang="es">Salud</category>
-  </programme>
-  <programme start="20261205100000 -0500" stop="20261205110000 -0500" channel="bh-tv.pe">
     <title lang="es">Casados y felices</title>
     <desc lang="es">Varias parejas nos dan sus testimonios y reciben el consejo de la experiencia, resolviendo muchas dudas y demostrando que el matrimonio es para valientes.</desc>
     <category lang="es">Religioso</category>
   </programme>
+  <programme start="20261205090000 -0500" stop="20261205093000 -0500" channel="bh-tv.pe">
+    <title lang="es">Mi primera biblia</title>
+    <desc lang="es">La historia bíblica contada de manera didáctica a través de la animación para que la aprendan los más chicos.</desc>
+    <category lang="es">D.Animados</category>
+  </programme>
+  <programme start="20261205093000 -0500" stop="20261205100000 -0500" channel="bh-tv.pe">
+    <title lang="es">El show de Sam</title>
+    <desc lang="es">Ministerio para niños que proclama el mensaje del evangelio y principios cristianos por medio de una presentación creativa de las historias de la Biblia.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205100000 -0500" stop="20261205103000 -0500" channel="bh-tv.pe">
+    <title lang="es">Súper libro</title>
+    <desc lang="es">Un espacio que presenta las aventuras de dos niños que se sumergen en las páginas de un libro que los llevará por diferentes historias que conectan al hombre con el amor supremo de Dios.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
+  <programme start="20261205103000 -0500" stop="20261205110000 -0500" channel="bh-tv.pe">
+    <title lang="es">Súper libro</title>
+    <desc lang="es">Un espacio que presenta las aventuras de dos niños que se sumergen en las páginas de un libro que los llevará por diferentes historias que conectan al hombre con el amor supremo de Dios.</desc>
+    <category lang="es">Infantil</category>
+  </programme>
   <programme start="20261205110000 -0500" stop="20261205120000 -0500" channel="bh-tv.pe">
+    <title lang="es">Más que una carrera</title>
+    <desc lang="es">Un espacio que busca ayudar a las personas a descubrir su propósito de vida y talento divino.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="bh-tv.pe">
+    <title lang="es">Victoriosas</title>
+    <desc lang="es">Un mensaje basado en la palabra de Dios para las mujeres, las cuales son importantes a su servicio. A traves del espacio, el público femenino podrá informarse sobre diversos temas de familia, espiritualidad, valores y más.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="bh-tv.pe">
     <title lang="es">Batalla cultural</title>
     <desc lang="es">Un espacio cuyo objetivo es el de informar y dialogar la coyuntura social, cultural y política de América latina.</desc>
     <category lang="es">Interés general</category>
   </programme>
-  <programme start="20261205120000 -0500" stop="20261205130000 -0500" channel="bh-tv.pe">
-    <title lang="es">Informativo</title>
-    <desc lang="es">Aborda la actualidad desde un enfoque periodístico que busca reflejar principios y valores, ofreciendo análisis político y cobertura en tiempo real.</desc>
-    <category lang="es">Interés general</category>
-  </programme>
-  <programme start="20261205130000 -0500" stop="20261205140000 -0500" channel="bh-tv.pe">
-    <title lang="es">La hora de la transformación</title>
-    <desc lang="es">Un ciclo de enseñanzas bíblicas que nos da herramientas para la vida cotidiana a través de las sagradas escrituras, rescatando los valores sociales y poniendo a nuestro alcance mensajes transformadores llenos de fe y esperanza.</desc>
-    <category lang="es">Religioso</category>
-  </programme>
   <programme start="20261205140000 -0500" stop="20261205150000 -0500" channel="bh-tv.pe">
-    <title lang="es">Bite</title>
-    <desc lang="es" />
-    <category lang="es">Interés general</category>
+    <title lang="es">A corazón abierto</title>
+    <desc lang="es">A través de interesantes historias médicas los protagonistas entrelazan sus vidas y sus emociones en el hospital que a partir de ahora será su nueva casa.</desc>
+    <category lang="es">Telenovela</category>
   </programme>
   <programme start="20261205150000 -0500" stop="20261205160000 -0500" channel="bh-tv.pe">
-    <title lang="es">Palabras de vida eterna</title>
-    <desc lang="es">Acompaña al reverendo Lima en esta edición en la cual presenta palabras de aliento, motivación e inspiración basadas en los mensajes de las sagradas escrituras, para que conozcas el propósito que Dios tiene reservado para ti.</desc>
-    <category lang="es">Religioso</category>
+    <title lang="es">Adorando</title>
+    <desc lang="es">Nos unimos en alabanzas y adoración a Dios.</desc>
+    <category lang="es">Musical</category>
   </programme>
   <programme start="20261205160000 -0500" stop="20261205170000 -0500" channel="bh-tv.pe">
     <title lang="es">Unydos</title>
     <desc lang="es">Un espacio que te permite mantener viva la llama del matrimonio, renovar la conexión y crecer como pareja junto a Dios.</desc>
     <category lang="es">Religioso</category>
   </programme>
-  <programme start="20261205170000 -0500" stop="20261205173000 -0500" channel="bh-tv.pe">
-    <title lang="es">Viajando con Jesús / Mizzu</title>
-    <desc lang="es" />
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261205173000 -0500" stop="20261205180000 -0500" channel="bh-tv.pe">
-    <title lang="es">Super libro / Musicales</title>
+  <programme start="20261205170000 -0500" stop="20261205180000 -0500" channel="bh-tv.pe">
+    <title lang="es">Bite</title>
     <desc lang="es" />
     <category lang="es">Interés general</category>
   </programme>
-  <programme start="20261205180000 -0500" stop="20261205183000 -0500" channel="bh-tv.pe">
-    <title lang="es">Mi casa feliz / Musicales / Los mizzu</title>
-    <desc lang="es" />
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261205183000 -0500" stop="20261205190000 -0500" channel="bh-tv.pe">
-    <title lang="es">Mi primera biblia / Promesita VCJ</title>
-    <desc lang="es" />
-    <category lang="es">Variedades</category>
+  <programme start="20261205180000 -0500" stop="20261205190000 -0500" channel="bh-tv.pe">
+    <title lang="es">Batalla cultural</title>
+    <desc lang="es">Un espacio cuyo objetivo es el de informar y dialogar la coyuntura social, cultural y política de América latina.</desc>
+    <category lang="es">Interés general</category>
   </programme>
   <programme start="20261205190000 -0500" stop="20261205200000 -0500" channel="bh-tv.pe">
     <title lang="es">Informativo</title>
     <desc lang="es">Aborda la actualidad desde un enfoque periodístico que busca reflejar principios y valores, ofreciendo análisis político y cobertura en tiempo real.</desc>
     <category lang="es">Interés general</category>
   </programme>
-  <programme start="20261205200000 -0500" stop="20261205220000 -0500" channel="bh-tv.pe">
-    <title lang="es">Revive campañas y convenciones</title>
-    <desc lang="es">Un espacio donde la presencia de Dios se hace realidad a través de la alabanza y la adoración. A través del programa, el público podrá reencontrarse con el amor de Jesús y con sus Sagradas Enseñanzas.</desc>
+  <programme start="20261205200000 -0500" stop="20261205210000 -0500" channel="bh-tv.pe">
+    <title lang="es">A corazón abierto</title>
+    <desc lang="es">A través de interesantes historias médicas los protagonistas entrelazan sus vidas y sus emociones en el hospital que a partir de ahora será su nueva casa.</desc>
+    <category lang="es">Telenovela</category>
+  </programme>
+  <programme start="20261205210000 -0500" stop="20261205220000 -0500" channel="bh-tv.pe">
+    <title lang="es">Historias reales</title>
+    <desc lang="es">Relatos e historias de personas que han experimentado una transformación y cambio en su vida interior a través de la presencia de Dios, con testimonios reveladores y datos impactantes.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205220000 -0500" stop="20261205230000 -0500" channel="bh-tv.pe">
-    <title lang="es">Creciendo en gracia</title>
-    <desc lang="es">Un espacio de contenido religioso para reflexionar, orar y conectar con la fe y la espiritualidad.</desc>
+    <title lang="es">Respuesta pastoral</title>
+    <desc lang="es">Todas las interrogantes son absueltas a través del programa dirigido a hombres y mujeres de todas las edades que tienen alguna inquietud o problema. Una guía espiritual de gran ayuda en estos tiempos.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261205230000 -0500" stop="20261206000000 -0500" channel="bh-tv.pe">
-    <title lang="es">Senda de justicia</title>
-    <desc lang="es">Un espacio de contenido religioso para reflexionar y conectar con la fe y la espiritualidad.</desc>
-    <category lang="es">Religioso</category>
+    <title lang="es">Adorando</title>
+    <desc lang="es">Nos unimos en alabanzas y adoración a Dios.</desc>
+    <category lang="es">Musical</category>
   </programme>
   <programme start="20261206000000 -0500" stop="20261206003000 -0500" channel="bh-tv.pe">
     <title lang="es">Musicales</title>
@@ -5537,8 +5427,8 @@
     <category lang="es">Interés general</category>
   </programme>
   <programme start="20261206023000 -0500" stop="20261206033000 -0500" channel="bh-tv.pe">
-    <title lang="es">Victoriosas</title>
-    <desc lang="es">Un mensaje basado en la palabra de Dios para las mujeres, las cuales son importantes a su servicio. A traves del espacio, el público femenino podrá informarse sobre diversos temas de familia, espiritualidad, valores y más.</desc>
+    <title lang="es">Unydos</title>
+    <desc lang="es">Un espacio que te permite mantener viva la llama del matrimonio, renovar la conexión y crecer como pareja junto a Dios.</desc>
     <category lang="es">Religioso</category>
   </programme>
   <programme start="20261206033000 -0500" stop="20261206043000 -0500" channel="bh-tv.pe">
