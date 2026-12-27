@@ -1666,6 +1666,126 @@
     <desc lang="es">Disfrute de la mejor cobertura de las noticias locales e internacionales de la actualidad para mantenerse actualizado en todo momento.</desc>
     <category lang="es">Noticiero</category>
   </programme>
+  <programme start="20261225060000 -0500" stop="20261225070000 -0500" channel="atv-sur.pe">
+    <title lang="es">Diez</title>
+    <desc lang="es">Espacio conducido por Álamo Pérez Luna, en el que te mostramos un collage de hechos relevantes que marcaron un hito en la historia de Perú y el mundo.</desc>
+    <category lang="es">- 26 y 27 - Navidad</category>
+  </programme>
+  <programme start="20261225070000 -0500" stop="20261225084500 -0500" channel="atv-sur.pe">
+    <title lang="es">Misa de Navidad</title>
+    <desc lang="es">Sigue la tradicional misa de celebración del nacimiento de Jesús.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261225084500 -0500" stop="20261225103000 -0500" channel="atv-sur.pe">
+    <title lang="es">El milagro de la Navidad de Jonathan Toomey</title>
+    <desc lang="es">Cuando un muchacho pierde su preciado juego de Navidad que lo unía a su fallecido padre, su madre convence a un viejo tallador de madera de mal genio para crear uno nuevo en reemplazo.</desc>
+    <category lang="es">The Christmas Miracle of Jonathan Toomey</category>
+  </programme>
+  <programme start="20261225103000 -0500" stop="20261225140000 -0500" channel="atv-sur.pe">
+    <title lang="es">Milagro en el hoyo 17</title>
+    <desc lang="es">Mitch, un hombre retirado de su profesión, encuentra misteriosamente debajo del árbol de navidad los palos de golf que su padre le dio hace ya algunos años. Es entonces cuando decide dedicarse profesionalmente al golf.</desc>
+    <category lang="es">Miracle on the 17th Green</category>
+  </programme>
+  <programme start="20261225140000 -0500" stop="20261225143000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261225143000 -0500" stop="20261225170000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261225170000 -0500" stop="20261225180000 -0500" channel="atv-sur.pe">
+    <title lang="es">Desafío Súper Humanos</title>
+    <desc lang="es">Una competencia en la que los participantes deben superar desafíos extremos para seguir en juego. Un concurso que pondrá a prueba la fuerza, destreza y resistencia de los participantes mientras compiten entre sí por ganar.</desc>
+    <category lang="es">Reality Show</category>
+  </programme>
+  <programme start="20261225180000 -0500" stop="20261225190000 -0500" channel="atv-sur.pe">
+    <title lang="es">Soy Luna</title>
+    <desc lang="es">Luna, una simple joven que desea ser patinadora profesional, debe afrontar un cambio rotundo en su vida cuando se muda con su familia a otro país. Ahora, tendrá que adaptarse a su nuevo y lujoso entorno, que poco tiene que ver con ella.</desc>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261225190000 -0500" stop="20261225200000 -0500" channel="atv-sur.pe">
+    <title lang="es">Desafío Marruecos</title>
+    <desc lang="es">Veintiún concursantes viajarán hasta la tierra árabe para enfrentarse a las pruebas físicas más extremas y a la convivencia con una sociedad milenaria de reglas y costumbres fascinantes.</desc>
+    <category lang="es">Reality Show</category>
+  </programme>
+  <programme start="20261225200000 -0500" stop="20261225210000 -0500" channel="atv-sur.pe">
+    <title lang="es">Revenge</title>
+    <desc lang="es">Hay una nueva vecina en el exclusivo pueblo de los Hamptons: Emily Thorne. Ella vivió allí años atrás hasta que alguien arruinó la vida de su familia y la suya para siempre. Ahora, vuelve para vengarse.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261225210000 -0500" stop="20261225223000 -0500" channel="atv-sur.pe">
+    <title lang="es">El milagro de la Navidad de Jonathan Toomey</title>
+    <desc lang="es">Cuando un muchacho pierde su preciado juego de Navidad que lo unía a su fallecido padre, su madre convence a un viejo tallador de madera de mal genio para crear uno nuevo en reemplazo.</desc>
+    <category lang="es">The Christmas Miracle of Jonathan Toomey</category>
+  </programme>
+  <programme start="20261225223000 -0500" stop="20261225233000 -0500" channel="atv-sur.pe">
+    <title lang="es">Anatomía según Grey</title>
+    <desc lang="es">Meredith Grey, hija de una cirujana general de renombre, integra un grupo de jóvenes doctores en el Hospital Seattle Grace. Allí, al igual que sus colegas, Meredith lucha por equilibrar su vida personal con su agitado trabajo.</desc>
+    <category lang="es">Drama</category>
+  </programme>
+  <programme start="20261225233000 -0500" stop="20261226000000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226000000 -0500" stop="20261226003000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226003000 -0500" stop="20261226010000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226010000 -0500" stop="20261226013000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226013000 -0500" stop="20261226020000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226020000 -0500" stop="20261226023000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226023000 -0500" stop="20261226030000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226030000 -0500" stop="20261226033000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226033000 -0500" stop="20261226040000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226040000 -0500" stop="20261226043000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226043000 -0500" stop="20261226050000 -0500" channel="atv-sur.pe">
+    <title lang="es">Geoherbal</title>
+    <desc lang="es">Espacio publicitario de Geoherbal.</desc>
+    <category lang="es">Publicidad</category>
+  </programme>
+  <programme start="20261226050000 -0500" stop="20261226060000 -0500" channel="atv-sur.pe">
+    <title lang="es">Tropimix</title>
+    <desc lang="es">Un programa de contenido musical que comparte diversos géneros como la salsa, la pachanga, la cumbia, y muchos ritmos más de todas las épocas. El programa presenta entrevistas con exponentes de la música.</desc>
+    <category lang="es">Musical</category>
+  </programme>
   <programme start="20261226060000 -0500" stop="20261226070000 -0500" channel="atv-sur.pe">
     <title lang="es">Diez</title>
     <desc lang="es">Espacio conducido por Álamo Pérez Luna, en el que te mostramos un collage de hechos relevantes que marcaron un hito en la historia de Perú y el mundo.</desc>
@@ -3201,379 +3321,514 @@
     <desc lang="es">Un espacio dedicado a la difusión y revaloración de las expresiones musicales autóctonas del Perú. Cientos de artistas nacionales han desfilado por el show difundiendo la música tradicional de nuestros pueblos.</desc>
     <category lang="es">Cultural</category>
   </programme>
-  <programme start="20261225000000 -0500" stop="20261225020000 -0500" channel="peru-magico.pe">
+  <programme start="20261227060000 -0500" stop="20261227070000 -0500" channel="tv-peru.pe">
+    <title lang="es">La Santa Misa</title>
+    <desc lang="es">La misa es el acto más elevado de toda la Iglesia católica y otras denominaciones cristianas, Una hora de reflexión.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227070000 -0500" stop="20261227090000 -0500" channel="tv-peru.pe">
+    <title lang="es">Primera hora</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261227090000 -0500" stop="20261227093000 -0500" channel="tv-peru.pe">
+    <title lang="es">Mercado peruano</title>
+    <desc lang="es">Productores y emprendedores de Perú cuentan cómo sus productos se cultivan, elaboran y comercializan. Cada historia explora los desafíos de la producción nacional y su llegada a los mercados.</desc>
+    <category lang="es">- El banano orgánico</category>
+  </programme>
+  <programme start="20261227093000 -0500" stop="20261227100000 -0500" channel="tv-peru.pe">
+    <title lang="es">La hora TAL</title>
+    <desc lang="es">Un encuentro de diversidad y riqueza promovido por las televisoras culturales de América Latina.</desc>
+    <category lang="es">- Parques naturales</category>
+  </programme>
+  <programme start="20261227100000 -0500" stop="20261227110000 -0500" channel="tv-peru.pe">
+    <title lang="es">A cuatro tiempos</title>
+    <desc lang="es">Un programa en donde aprenderemos más sobre nuestro Caballo Peruano de Paso y sus tradiciones.</desc>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261227110000 -0500" stop="20261227120000 -0500" channel="tv-peru.pe">
+    <title lang="es">Misa dominical</title>
+    <desc lang="es">Un espacio para reencontrarse con la calidez de Dios y sus Sagradas Enseñanzas. El público podrá disfrutar de una misa dominical como espacio de adoración y reflexión espiritual a través de la interpretación de la Palabra de Cristo.</desc>
+    <category lang="es">Religioso</category>
+  </programme>
+  <programme start="20261227120000 -0500" stop="20261227130000 -0500" channel="tv-peru.pe">
+    <title lang="es">Mediodía criollo</title>
+    <desc lang="es">Disfruta de un espacio con identidad, cultura y emoción que busca revaloriza el criollismo junto a los íconos del folclor costeño. Junto a Lucy Avilés y Carlos Ardiles, el público podrá disfrutar del talento de diversos cantantes y músicos.</desc>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261227130000 -0500" stop="20261227150000 -0500" channel="tv-peru.pe">
+    <title lang="es">Miski Takiy</title>
+    <desc lang="es">Un espacio dedicado a la difusión y revaloración de las expresiones musicales autóctonas del Perú. Cientos de artistas nacionales han desfilado por el show difundiendo la música tradicional de nuestros pueblos.</desc>
+    <category lang="es">- Amaranta / Celinda Vargas / Chicas indomables y orquesta</category>
+  </programme>
+  <programme start="20261227150000 -0500" stop="20261227170000 -0500" channel="tv-peru.pe">
+    <title lang="es">Domingos de fiesta</title>
+    <desc lang="es">La verdadera fiesta comienza los fines de semana. Disfruta junto a María Grazia Polanco y Santiago Suárez de los mejores grupos de cumbia, salsa y otros géneros peruanos en vivo y nadie podrá parar de bailar durante toda la transmisión.</desc>
+    <category lang="es">- Kate Candela / La Máquina Timbera / Armonía 10 de Walther Lozada</category>
+  </programme>
+  <programme start="20261227170000 -0500" stop="20261227180000 -0500" channel="tv-peru.pe">
+    <title lang="es">Reportaje al Perú</title>
+    <desc lang="es">En Puno, descubra impresionantes paisajes, una historia milenaria y una gastronomía que enamora. Déjate sorprender por la magia del altiplano y descubre por qué el Perú es uno de los destinos más fascinantes del mundo.</desc>
+    <category lang="es">- Puno Ayavirí</category>
+  </programme>
+  <programme start="20261227180000 -0500" stop="20261227193000 -0500" channel="tv-peru.pe">
+    <title lang="es">Con sabor a Perú</title>
+    <desc lang="es">El chef Israel Laura nos invita a diferentes lugares del Perú para descubrir historias, personajes, recetas y a experimentar con nuevos sabores y alimentos.</desc>
+    <category lang="es">- El sabor de la Navidad en Tarapoto</category>
+  </programme>
+  <programme start="20261227193000 -0500" stop="20261227200000 -0500" channel="tv-peru.pe">
+    <title lang="es">Hora central</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada.</desc>
+    <category lang="es">Periodístico</category>
+  </programme>
+  <programme start="20261227200000 -0500" stop="20261227210000 -0500" channel="tv-peru.pe">
+    <title lang="es">Honores policiales</title>
+    <desc lang="es">Sigue la vida y el trabajo de los oficiales de la comisaría de Balihe. Con la ayuda de los ancianos de la comisaría, aprenderán a gestionar su vida y su trabajo y, con el tiempo, se convertirán en policías destacados.</desc>
+    <category lang="es">Episodio 29 - De repente...</category>
+  </programme>
+  <programme start="20261227210000 -0500" stop="20261227220000 -0500" channel="tv-peru.pe">
+    <title lang="es">Honores policiales</title>
+    <desc lang="es">Sigue la vida y el trabajo de los oficiales de la comisaría de Balihe. Con la ayuda de los ancianos de la comisaría, aprenderán a gestionar su vida y su trabajo y, con el tiempo, se convertirán en policías destacados.</desc>
+    <category lang="es">Episodio 30</category>
+  </programme>
+  <programme start="20261227220000 -0500" stop="20261227230000 -0500" channel="tv-peru.pe">
+    <title lang="es">Honores policiales</title>
+    <desc lang="es">Sigue la vida y el trabajo de los oficiales de la comisaría de Balihe. Con la ayuda de los ancianos de la comisaría, aprenderán a gestionar su vida y su trabajo y, con el tiempo, se convertirán en policías destacados.</desc>
+    <category lang="es">Episodio 31</category>
+  </programme>
+  <programme start="20261227230000 -0500" stop="20261228000000 -0500" channel="tv-peru.pe">
+    <title lang="es">Presencia cultural</title>
+    <desc lang="es">Segmento que brinda la oportunidad de conocer el patrimonio histórico, así como también los valores artísticos y culturales del Perú. Asimismo, trata de reflejar la actividad típica de sus ciudades, buscando resaltar su importancia.</desc>
+    <category lang="es">Cultural</category>
+  </programme>
+  <programme start="20261228000000 -0500" stop="20261228020000 -0500" channel="tv-peru.pe">
+    <title lang="es">Domingos de fiesta</title>
+    <desc lang="es">La verdadera fiesta comienza los fines de semana. Disfruta junto a María Grazia Polanco y Santiago Suárez de los mejores grupos de cumbia, salsa y otros géneros peruanos en vivo y nadie podrá parar de bailar durante toda la transmisión.</desc>
+    <category lang="es">Musical</category>
+  </programme>
+  <programme start="20261228020000 -0500" stop="20261228030000 -0500" channel="tv-peru.pe">
+    <title lang="es">Con sabor a Perú</title>
+    <desc lang="es">El chef Israel Laura nos invita a diferentes lugares del Perú para descubrir historias, personajes, recetas y a experimentar con nuevos sabores y alimentos.</desc>
+    <category lang="es">Cocina</category>
+  </programme>
+  <programme start="20261228030000 -0500" stop="20261228050000 -0500" channel="tv-peru.pe">
+    <title lang="es">Todo fútbol</title>
+    <desc lang="es">Las noticias deportivas presentadas por el mejor equipo de periodistas deportivos, desde un enfoque distinto.</desc>
+    <category lang="es">Todo fútbol</category>
+  </programme>
+  <programme start="20261228050000 -0500" stop="20261228053000 -0500" channel="tv-peru.pe">
+    <title lang="es">Jiwasanaka</title>
+    <desc lang="es">La información actual con las características culturales de la Gran Nación Aimara.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261228053000 -0500" stop="20261228073000 -0500" channel="tv-peru.pe">
+    <title lang="es">Ñuqanchik</title>
+    <desc lang="es">Espacio que tiene la intención de llevar actualidad a cuatro millones de peruanos que son quechua hablantes. Un compromiso con el fomento de la educación intercultural, para así llevar más y mejor información a todos los peruanos.</desc>
+    <category lang="es">Noticiero</category>
+  </programme>
+  <programme start="20261225230000 -0500" stop="20261226010000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225020000 -0500" stop="20261225030000 -0500" channel="peru-magico.pe">
+  <programme start="20261225010000 -0500" stop="20261225020000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261225020000 -0500" stop="20261225023000 -0500" channel="peru-magico.pe">
+    <title lang="es">Entre cuchillos y fuego</title>
+    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261225023000 -0500" stop="20261225030000 -0500" channel="peru-magico.pe">
+    <title lang="es">La gran despensa</title>
+    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225030000 -0500" stop="20261225033000 -0500" channel="peru-magico.pe">
-    <title lang="es">Entre cuchillos y fuego</title>
-    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
+    <title lang="es">Dulces Secretos</title>
+    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225033000 -0500" stop="20261225040000 -0500" channel="peru-magico.pe">
-    <title lang="es">La gran despensa</title>
-    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
+    <title lang="es">Más rico</title>
+    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225040000 -0500" stop="20261225043000 -0500" channel="peru-magico.pe">
-    <title lang="es">Dulces Secretos</title>
-    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
+    <title lang="es">La 4ta pantalla</title>
+    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225043000 -0500" stop="20261225050000 -0500" channel="peru-magico.pe">
-    <title lang="es">Más rico</title>
-    <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
+    <title lang="es">Ximena en Casa</title>
+    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225050000 -0500" stop="20261225053000 -0500" channel="peru-magico.pe">
-    <title lang="es">La 4ta pantalla</title>
-    <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
+    <title lang="es">Celebra Perú</title>
+    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225053000 -0500" stop="20261225060000 -0500" channel="peru-magico.pe">
-    <title lang="es">Ximena en Casa</title>
-    <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
+    <title lang="es">Cocina en un Toque</title>
+    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225060000 -0500" stop="20261225063000 -0500" channel="peru-magico.pe">
-    <title lang="es">Celebra Perú</title>
-    <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
+    <title lang="es">Perú Surf</title>
+    <desc lang="es">Programación de Perú Surf por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225063000 -0500" stop="20261225070000 -0500" channel="peru-magico.pe">
-    <title lang="es">Cocina en un Toque</title>
-    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261225070000 -0500" stop="20261225073000 -0500" channel="peru-magico.pe">
-    <title lang="es">Perú Surf</title>
-    <desc lang="es">Programación de Perú Surf por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261225073000 -0500" stop="20261225080000 -0500" channel="peru-magico.pe">
     <title lang="es">Full Ruedas</title>
     <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225080000 -0500" stop="20261225100000 -0500" channel="peru-magico.pe">
+  <programme start="20261225070000 -0500" stop="20261225090000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225100000 -0500" stop="20261225110000 -0500" channel="peru-magico.pe">
+  <programme start="20261225090000 -0500" stop="20261225100000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225110000 -0500" stop="20261225130000 -0500" channel="peru-magico.pe">
+  <programme start="20261225100000 -0500" stop="20261225120000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225130000 -0500" stop="20261225150000 -0500" channel="peru-magico.pe">
+  <programme start="20261225120000 -0500" stop="20261225140000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225150000 -0500" stop="20261225153000 -0500" channel="peru-magico.pe">
+  <programme start="20261225140000 -0500" stop="20261225143000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225153000 -0500" stop="20261225173000 -0500" channel="peru-magico.pe">
+  <programme start="20261225143000 -0500" stop="20261225163000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261225163000 -0500" stop="20261225173000 -0500" channel="peru-magico.pe">
+    <title lang="es">El camerino</title>
+    <desc lang="es">Programación de El camerino por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225173000 -0500" stop="20261225183000 -0500" channel="peru-magico.pe">
-    <title lang="es">El camerino</title>
-    <desc lang="es">Programación de El camerino por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261225183000 -0500" stop="20261225193000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225193000 -0500" stop="20261225213000 -0500" channel="peru-magico.pe">
+  <programme start="20261225183000 -0500" stop="20261225203000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225213000 -0500" stop="20261225220000 -0500" channel="peru-magico.pe">
+  <programme start="20261225203000 -0500" stop="20261225210000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225220000 -0500" stop="20261225230000 -0500" channel="peru-magico.pe">
+  <programme start="20261225210000 -0500" stop="20261225220000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261225220000 -0500" stop="20261225223000 -0500" channel="peru-magico.pe">
+    <title lang="es">Cocina en un Toque</title>
+    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261225223000 -0500" stop="20261225230000 -0500" channel="peru-magico.pe">
+    <title lang="es">Dulces Secretos</title>
+    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225230000 -0500" stop="20261225233000 -0500" channel="peru-magico.pe">
-    <title lang="es">Cocina en un Toque</title>
-    <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
+    <title lang="es">Full Ruedas</title>
+    <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261225233000 -0500" stop="20261226000000 -0500" channel="peru-magico.pe">
-    <title lang="es">Dulces Secretos</title>
-    <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
+  <programme start="20261225233000 -0500" stop="20261226003000 -0500" channel="peru-magico.pe">
+    <title lang="es">Jamás perfectas</title>
+    <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226000000 -0500" stop="20261226020000 -0500" channel="peru-magico.pe">
+  <programme start="20261226230000 -0500" stop="20261227010000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226020000 -0500" stop="20261226030000 -0500" channel="peru-magico.pe">
+  <programme start="20261226010000 -0500" stop="20261226020000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261226020000 -0500" stop="20261226023000 -0500" channel="peru-magico.pe">
+    <title lang="es">Entre cuchillos y fuego</title>
+    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261226023000 -0500" stop="20261226030000 -0500" channel="peru-magico.pe">
+    <title lang="es">La gran despensa</title>
+    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261226030000 -0500" stop="20261226033000 -0500" channel="peru-magico.pe">
-    <title lang="es">Entre cuchillos y fuego</title>
-    <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261226033000 -0500" stop="20261226040000 -0500" channel="peru-magico.pe">
-    <title lang="es">La gran despensa</title>
-    <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
-    <category lang="es">Variedades</category>
-  </programme>
-  <programme start="20261226040000 -0500" stop="20261226043000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226043000 -0500" stop="20261226050000 -0500" channel="peru-magico.pe">
+  <programme start="20261226033000 -0500" stop="20261226040000 -0500" channel="peru-magico.pe">
     <title lang="es">Más rico</title>
     <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226050000 -0500" stop="20261226053000 -0500" channel="peru-magico.pe">
+  <programme start="20261226040000 -0500" stop="20261226043000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226053000 -0500" stop="20261226060000 -0500" channel="peru-magico.pe">
+  <programme start="20261226043000 -0500" stop="20261226050000 -0500" channel="peru-magico.pe">
     <title lang="es">Ximena en Casa</title>
     <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226060000 -0500" stop="20261226063000 -0500" channel="peru-magico.pe">
+  <programme start="20261226050000 -0500" stop="20261226053000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226063000 -0500" stop="20261226070000 -0500" channel="peru-magico.pe">
+  <programme start="20261226053000 -0500" stop="20261226060000 -0500" channel="peru-magico.pe">
     <title lang="es">Cocina en un Toque</title>
     <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226070000 -0500" stop="20261226073000 -0500" channel="peru-magico.pe">
+  <programme start="20261226060000 -0500" stop="20261226063000 -0500" channel="peru-magico.pe">
     <title lang="es">Perú Surf</title>
     <desc lang="es">Programación de Perú Surf por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226073000 -0500" stop="20261226080000 -0500" channel="peru-magico.pe">
+  <programme start="20261226063000 -0500" stop="20261226070000 -0500" channel="peru-magico.pe">
     <title lang="es">Full Ruedas</title>
     <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226080000 -0500" stop="20261226100000 -0500" channel="peru-magico.pe">
+  <programme start="20261226070000 -0500" stop="20261226090000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226100000 -0500" stop="20261226110000 -0500" channel="peru-magico.pe">
+  <programme start="20261226090000 -0500" stop="20261226100000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226110000 -0500" stop="20261226130000 -0500" channel="peru-magico.pe">
+  <programme start="20261226100000 -0500" stop="20261226120000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226130000 -0500" stop="20261226150000 -0500" channel="peru-magico.pe">
+  <programme start="20261226120000 -0500" stop="20261226140000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226150000 -0500" stop="20261226153000 -0500" channel="peru-magico.pe">
+  <programme start="20261226140000 -0500" stop="20261226143000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226153000 -0500" stop="20261226173000 -0500" channel="peru-magico.pe">
+  <programme start="20261226143000 -0500" stop="20261226163000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226173000 -0500" stop="20261226183000 -0500" channel="peru-magico.pe">
+  <programme start="20261226163000 -0500" stop="20261226173000 -0500" channel="peru-magico.pe">
     <title lang="es">El camerino</title>
     <desc lang="es">Programación de El camerino por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226183000 -0500" stop="20261226193000 -0500" channel="peru-magico.pe">
+  <programme start="20261226173000 -0500" stop="20261226183000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226193000 -0500" stop="20261226213000 -0500" channel="peru-magico.pe">
+  <programme start="20261226183000 -0500" stop="20261226203000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226213000 -0500" stop="20261226220000 -0500" channel="peru-magico.pe">
+  <programme start="20261226203000 -0500" stop="20261226210000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226220000 -0500" stop="20261226230000 -0500" channel="peru-magico.pe">
+  <programme start="20261226210000 -0500" stop="20261226220000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226230000 -0500" stop="20261226233000 -0500" channel="peru-magico.pe">
+  <programme start="20261226220000 -0500" stop="20261226223000 -0500" channel="peru-magico.pe">
     <title lang="es">Cocina en un Toque</title>
     <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261226233000 -0500" stop="20261227000000 -0500" channel="peru-magico.pe">
+  <programme start="20261226223000 -0500" stop="20261226230000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227000000 -0500" stop="20261227020000 -0500" channel="peru-magico.pe">
-    <title lang="es">Fútbol Peruano Primera División</title>
-    <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
+  <programme start="20261226230000 -0500" stop="20261226233000 -0500" channel="peru-magico.pe">
+    <title lang="es">Full Ruedas</title>
+    <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227020000 -0500" stop="20261227030000 -0500" channel="peru-magico.pe">
+  <programme start="20261226233000 -0500" stop="20261227003000 -0500" channel="peru-magico.pe">
     <title lang="es">Jamás perfectas</title>
     <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227030000 -0500" stop="20261227033000 -0500" channel="peru-magico.pe">
+  <programme start="20261227230000 -0500" stop="20261228010000 -0500" channel="peru-magico.pe">
+    <title lang="es">Fútbol Peruano Primera División</title>
+    <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261227010000 -0500" stop="20261227020000 -0500" channel="peru-magico.pe">
+    <title lang="es">Jamás perfectas</title>
+    <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261227020000 -0500" stop="20261227023000 -0500" channel="peru-magico.pe">
     <title lang="es">Entre cuchillos y fuego</title>
     <desc lang="es">Programación de Entre cuchillos y fuego por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227033000 -0500" stop="20261227040000 -0500" channel="peru-magico.pe">
+  <programme start="20261227023000 -0500" stop="20261227030000 -0500" channel="peru-magico.pe">
     <title lang="es">La gran despensa</title>
     <desc lang="es">Programación de La gran despensa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227040000 -0500" stop="20261227043000 -0500" channel="peru-magico.pe">
+  <programme start="20261227030000 -0500" stop="20261227033000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227043000 -0500" stop="20261227050000 -0500" channel="peru-magico.pe">
+  <programme start="20261227033000 -0500" stop="20261227040000 -0500" channel="peru-magico.pe">
     <title lang="es">Más rico</title>
     <desc lang="es">Programación de Más rico por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227050000 -0500" stop="20261227053000 -0500" channel="peru-magico.pe">
+  <programme start="20261227040000 -0500" stop="20261227043000 -0500" channel="peru-magico.pe">
     <title lang="es">La 4ta pantalla</title>
     <desc lang="es">Programación de La 4ta pantalla por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227053000 -0500" stop="20261227060000 -0500" channel="peru-magico.pe">
+  <programme start="20261227043000 -0500" stop="20261227050000 -0500" channel="peru-magico.pe">
     <title lang="es">Ximena en Casa</title>
     <desc lang="es">Programación de Ximena en Casa por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227060000 -0500" stop="20261227063000 -0500" channel="peru-magico.pe">
+  <programme start="20261227050000 -0500" stop="20261227053000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227063000 -0500" stop="20261227070000 -0500" channel="peru-magico.pe">
+  <programme start="20261227053000 -0500" stop="20261227060000 -0500" channel="peru-magico.pe">
     <title lang="es">Cocina en un Toque</title>
     <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227070000 -0500" stop="20261227073000 -0500" channel="peru-magico.pe">
+  <programme start="20261227060000 -0500" stop="20261227063000 -0500" channel="peru-magico.pe">
     <title lang="es">Perú Surf</title>
     <desc lang="es">Programación de Perú Surf por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227073000 -0500" stop="20261227080000 -0500" channel="peru-magico.pe">
+  <programme start="20261227063000 -0500" stop="20261227070000 -0500" channel="peru-magico.pe">
     <title lang="es">Full Ruedas</title>
     <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227080000 -0500" stop="20261227100000 -0500" channel="peru-magico.pe">
+  <programme start="20261227070000 -0500" stop="20261227090000 -0500" channel="peru-magico.pe">
     <title lang="es">N Noticias</title>
     <desc lang="es">Programación de N Noticias por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227100000 -0500" stop="20261227110000 -0500" channel="peru-magico.pe">
+  <programme start="20261227090000 -0500" stop="20261227100000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227110000 -0500" stop="20261227130000 -0500" channel="peru-magico.pe">
+  <programme start="20261227100000 -0500" stop="20261227120000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227130000 -0500" stop="20261227150000 -0500" channel="peru-magico.pe">
+  <programme start="20261227120000 -0500" stop="20261227140000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227150000 -0500" stop="20261227153000 -0500" channel="peru-magico.pe">
+  <programme start="20261227140000 -0500" stop="20261227143000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227153000 -0500" stop="20261227173000 -0500" channel="peru-magico.pe">
+  <programme start="20261227143000 -0500" stop="20261227163000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227173000 -0500" stop="20261227183000 -0500" channel="peru-magico.pe">
+  <programme start="20261227163000 -0500" stop="20261227173000 -0500" channel="peru-magico.pe">
     <title lang="es">El camerino</title>
     <desc lang="es">Programación de El camerino por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227183000 -0500" stop="20261227193000 -0500" channel="peru-magico.pe">
+  <programme start="20261227173000 -0500" stop="20261227183000 -0500" channel="peru-magico.pe">
     <title lang="es">Antesala</title>
     <desc lang="es">Programación de Antesala por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227193000 -0500" stop="20261227213000 -0500" channel="peru-magico.pe">
+  <programme start="20261227183000 -0500" stop="20261227203000 -0500" channel="peru-magico.pe">
     <title lang="es">Fútbol Peruano Primera División</title>
     <desc lang="es">Programación de Fútbol Peruano Primera División por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227213000 -0500" stop="20261227220000 -0500" channel="peru-magico.pe">
+  <programme start="20261227203000 -0500" stop="20261227210000 -0500" channel="peru-magico.pe">
     <title lang="es">Celebra Perú</title>
     <desc lang="es">Programación de Celebra Perú por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227220000 -0500" stop="20261227230000 -0500" channel="peru-magico.pe">
+  <programme start="20261227210000 -0500" stop="20261227220000 -0500" channel="peru-magico.pe">
     <title lang="es">Wantan digital</title>
     <desc lang="es">Programación de Wantan digital por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227230000 -0500" stop="20261227233000 -0500" channel="peru-magico.pe">
+  <programme start="20261227220000 -0500" stop="20261227223000 -0500" channel="peru-magico.pe">
     <title lang="es">Cocina en un Toque</title>
     <desc lang="es">Programación de Cocina en un Toque por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
-  <programme start="20261227233000 -0500" stop="20261228000000 -0500" channel="peru-magico.pe">
+  <programme start="20261227223000 -0500" stop="20261227230000 -0500" channel="peru-magico.pe">
     <title lang="es">Dulces Secretos</title>
     <desc lang="es">Programación de Dulces Secretos por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261227230000 -0500" stop="20261227233000 -0500" channel="peru-magico.pe">
+    <title lang="es">Full Ruedas</title>
+    <desc lang="es">Programación de Full Ruedas por Perú Mágico.</desc>
+    <category lang="es">Variedades</category>
+  </programme>
+  <programme start="20261227233000 -0500" stop="20261228003000 -0500" channel="peru-magico.pe">
+    <title lang="es">Jamás perfectas</title>
+    <desc lang="es">Programación de Jamás perfectas por Perú Mágico.</desc>
     <category lang="es">Variedades</category>
   </programme>
   <programme start="20261225000000 -0500" stop="20261225060000 -0500" channel="global-tv.pe">
